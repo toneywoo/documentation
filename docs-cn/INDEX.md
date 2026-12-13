@@ -1,0 +1,55 @@
+# Armbian 文档中文译本：索引与约定
+
+本目录（`docs-cn/`）是 `armbian/documentation`（docs.armbian.com 站点源码）的中文翻译镜像，供中文读者快速上手与查阅。
+译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `065b01c5`（跟踪 armbian/documentation，2026-12-13）。
+
+## 组织约定
+
+- **镜像树**：`docs-cn/` 下的子目录与文件路径和 `docs/` 一一对应
+  （`docs/config/kernel.md` ↔ `docs-cn/config/kernel.md`），导航可预期，互链好改写。
+- **不在镜像范围**：仓库根 `README.md`（仓库构建说明）、`tools/`（Python 工具）、
+  `.github/`（CI 与模板）、`mkdocs.yml`（站点配置）、`overrides/`、`serve-docs-local.sh`。
+  `docs/README.md`（占位存根）在范围内，照译。
+- **图片不译**：正文引用的 `docs/images/…` 图片保持英文原样，译文内链接指回
+  `../docs/images/…`（`docs-cn/` 与 `docs/` 同级，相对路径深度一致）。
+- **原文不动**：`docs/` 保持上游原样。译文只增不改原文，将来 `cn` 分支合并上游时冲突面最小
+  （上游永远不碰 `docs-cn/`）。
+- **每篇译文头部**带一行元信息：原文路径、基线 commit、翻译日期，便于上游前进后判断是否过期。
+- **互链规则**：文内链接若目标已有中文译本则指向译本（相对路径），锚点随译文标题改写；
+  否则指回原文英文版。站外链接（armbian.com、论坛等）原样保留。
+- **保留英文**：代码标识符、命令、包名、配置键、文件名、产品名（Armbian、armbian-config、
+  MkDocs、Debian、Ubuntu）、硬件与 SoC 名（Rockchip、Sunxi、RK3588、Orange Pi）不译；
+  术语对照见 `glossary.md`，全书统一。
+
+## 上游生成页说明
+
+上游 CI 会自动再生成部分内容，译文对这些页是**基线时点的快照**，同步时以 `git diff` 为准重译变动部分：
+
+- `software/`（92 篇）：由 `tools/` 从相邻 `armbian/configng` 检出生成的每应用页面；
+- `status/`（8 篇）：自动生成的状态页（镜像源、apt 仓库等）；
+- `releases/index.md`：由 `tools/generate-release-index.py` 从旁边的 release 页再生成。
+
+## 批次与进度
+
+| 批次 | 范围 | 规模 | 状态 |
+| --- | --- | --- | --- |
+| B1 入门与用户 | docs/ 根 4 篇、getting-started 10、community 3、user-guide 5 | 22 篇 / 约 90KB | 进行中 |
+| B2 配置与贡献 | config 9、contribute 9 | 18 篇 / 约 146KB | 未开始 |
+| B3 构建框架 | build-framework 30 | 30 篇 / 约 294KB | 未开始 |
+| B4 软件页 | software 92 | 92 篇 / 约 238KB | 未开始 |
+| B5 版本与状态 | releases 11、status 8 | 19 篇 / 约 1033KB | 未开始 |
+
+## 翻译约定
+
+- 语气：技术文档直译为主，不添油加醋；原文的警告/提醒句式保留强调语气。
+- 长句可拆分为中文短句，但不得增删技术事实。
+- 表格、代码块、命令行示例原样保留，仅译表头与说明文字。
+- 版本号、日期、下载链接、硬件型号逐字保留。
+- Armbian 特有的页面结构（标题 → 用途 → 步骤 → 参见）保持与原文一致，锚点改写后需全树校验。
+
+## 同步约定
+
+- 本地克隆为浅克隆（`--depth 1 --filter=blob:none`，非 cone 稀疏检出只含 `docs/` 的 md 与根文件）。
+- 同步用移植法：拉最新 main → 对照上游 `docs/` 改动重译受影响篇目、更新各篇头注基线。
+  浅历史先加深（如 `git fetch --depth 50`）即可正常 merge；找不到公共祖先时才退回纯移植。
+- 上游文档较稳定（月级更新），但 software/ 与 status/ 为生成页，同步时先看 CI 是否再生成过。
