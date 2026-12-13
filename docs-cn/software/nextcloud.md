@@ -26,7 +26,7 @@ Nextcloud 让你随时随地访问自己的所有文件。你的照片和文档�
 <!--- header STOP from tools/include/markdown/NCT001-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Media → Nextcloud** 安装
+从 **[armbian-config](../config/index.md) → Software → Media → Nextcloud** 安装
 
 该应用没有独立镜像。[先安装 Armbian 系统镜像](index.md#how-to-install-an-app)，然后再安装应用。如需应用帮助，请[阅读其文档](https://nextcloud.com/support/)。
 

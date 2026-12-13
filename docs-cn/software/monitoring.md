@@ -11,7 +11,7 @@ comments: true
 # 实时监控、指标收集与在线状态
 
 
-通过 [`armbian-config`](../../config/index.md) 或从下面的页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或从下面的页面安装并配置这些应用：
 
 - [Grafana](grafana.md) — Grafana 数据分析
 - [NetAlertX](netalertx.md) — NetAlertX 网络扫描器与通知框架

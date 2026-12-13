@@ -28,7 +28,7 @@ comments: true
 
 ### 权益
 
-* Armbian 将通过其[镜像源网络](../../status/mirrors.md)（背后是自动的最近镜像源选择）发布与分发"稳定"镜像
+* Armbian 将通过其[镜像源网络](../status/mirrors.md)（背后是自动的最近镜像源选择）发布与分发"稳定"镜像
 * Armbian 将发布与分发"滚动"[镜像](https://github.com/armbian/os/releases/latest)（在 GitHub 与各自的下载页面）
 * 尽力而为地支持 SBC 维护者，确保其与 [Armbian 构建框架](https://github.com/armbian/build) 内的兼容性
 * 尽力而为地提供团队独有的专业知识，协助维护者应对一般性挑战

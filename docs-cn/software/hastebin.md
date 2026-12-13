@@ -26,7 +26,7 @@ Hastebin 是一款快速、简单的自托管粘贴板（pastebin）服务器。
 <!--- header STOP from tools/include/markdown/HPS001-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Media → Hastebin** 安装
+从 **[armbian-config](../config/index.md) → Software → Media → Hastebin** 安装
 
 该应用没有独立镜像。请先[安装 Armbian 系统镜像](index.md#how-to-install-an-app)，再安装应用。如需应用方面的帮助，请[阅读其文档](https://github.com/rpardini/ansi-hastebin)。
 

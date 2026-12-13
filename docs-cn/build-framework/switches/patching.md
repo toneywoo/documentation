@@ -8,7 +8,7 @@ description: "Armbian 构建的开发者开关：把内核/U-Boot 补丁往返�
 # 打补丁
 
 面向开发者的开关，用于补丁往返与构建调试。大多数只在你处理框架的补丁集时
-才相关——另见[用户配置](../user-configurations.md#user-provided-patches)。
+才相关——另见[用户配置](../user-configurations.md#补丁)。
 
 #### DEBUG_PATCHING
 

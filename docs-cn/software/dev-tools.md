@@ -11,7 +11,7 @@ comments: true
 # 开发应用与工具
 
 
-通过 [`armbian-config`](../../config/index.md) 或以下页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或以下页面安装并配置这些应用：
 
 - [Git CLI](git-cli.md) — 用于克隆和管理仓库的工具安装（git）
 - [Code-server](code-server.md) — 浏览器中的 Code-server VS Code

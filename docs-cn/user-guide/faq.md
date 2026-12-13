@@ -43,7 +43,7 @@ Armbian 是一个为单板计算机（SBC）优化的轻量 Linux 发行版。�
 
 ## WIP、EOS、CSC 是什么意思？
 
-这些表示[**支持状态**](../../contribute/board-support-rules.md)：
+这些表示[**支持状态**](../contribute/board-support-rules.md)：
 
 - **.conf**：*Official Configuration*（官方配置）。此状态的板子由 Armbian 团队支持，视厂商参与度、稳定性与可用维护资源的不同，享有 **Standard** 或 **Platinum** 支持等级。
 - **WIP**：*Work In Progress*（进行中）。早期开发；**尚未可用于生产**。
@@ -81,7 +81,7 @@ Armbian 是一个为单板计算机（SBC）优化的轻量 Linux 发行版。�
 WiFi 兼容性取决于 **Linux 内核驱动支持**。采用 **Intel、Atheros 或 Realtek 芯片**的适配器往往**开箱即用**表现更好。
 
 性能与兼容性详情请见：  
-<../../status/wifi-performance.md>
+<../status/wifi-performance.md>
 
 注意：**结果因板子而异**，因为存在**功耗限制、USB/PCI 怪癖**以及驱动成熟度差异。
 
@@ -89,7 +89,7 @@ WiFi 兼容性取决于 **Linux 内核驱动支持**。采用 **Intel、Atheros 
 
 为所有板子的内核、用户空间与桌面的**所有组合**创建并维护镜像，**在技术和财务上都不可行**。我们为每块板子提供**[一组精心挑选的默认镜像](https://github.com/armbian/os/blob/main/userpatches/targets-release-standard-support.yaml)**。
 
-不过，使用 [**Armbian 构建框架**](../../build-framework/getting-started.md)，你可以**轻松创建定制镜像**。它文档完善，中等经验水平的用户也能上手。
+不过，使用 [**Armbian 构建框架**](../build-framework/getting-started.md)，你可以**轻松创建定制镜像**。它文档完善，中等经验水平的用户也能上手。
 
 如果有足够多用户对某个特定配置表现出兴趣，我们可能会相应**调整构建目标**。
 
@@ -101,7 +101,7 @@ WiFi 兼容性取决于 **Linux 内核驱动支持**。采用 **Intel、Atheros 
 
 发行版升级**不在 Armbian 支持范围内**。如果你尝试这样的升级，出了问题我们无法提供帮助。
 
-[armbian-config](../../config/updates.md#stable-distro-upgrade) 中有一个**实验性升级选项**，但它*按原样*提供且不受支持。
+[armbian-config](../config/updates.md#稳定发行版升级) 中有一个**实验性升级选项**，但它*按原样*提供且不受支持。
 
 请记住：
 

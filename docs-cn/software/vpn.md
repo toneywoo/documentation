@@ -11,7 +11,7 @@ comments: true
 # 虚拟专用网络工具
 
 
-通过 [`armbian-config`](../../config/index.md) 或以下页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或以下页面安装并配置这些应用：
 
 - [WireGuard](wireguard.md) — WireGuard VPN 服务器
 - [ZeroTier](zerotier.md) — ZeroTier 通过你自己的私有网络连接全球设备

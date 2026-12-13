@@ -23,7 +23,7 @@ comments: true
 :material-cpu-64-bit:{ title="Architecture" } <span style="background-color:#e0e0e0; color:#333333; padding:3px 6px; border-radius:4px; font-size:90%;">x86-64</span> <span style="background-color:#d3f9d8; color:#1b5e20; padding:3px 6px; border-radius:4px; font-size:90%;">arm64</span> · :material-book-open-variant:{ title="Documentation" } [Documentation](https://netbox.readthedocs.io/en/stable/) · :material-lan-connect:{ title="Access port" } `http://<your.IP>:8222`
 
 
-从 **[armbian-config](../../config/index.md) → Software → Netconfig → nload** 安装
+从 **[armbian-config](../config/index.md) → Software → Netconfig → nload** 安装
 
 该应用没有独立镜像。[先安装 Armbian 系统镜像](index.md#how-to-install-an-app)，然后再安装应用。如需应用帮助，请[阅读其文档](https://netbox.readthedocs.io/en/stable/)。
 

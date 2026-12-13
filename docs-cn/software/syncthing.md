@@ -26,7 +26,7 @@ Syncthing 用开放、可信、去中心化的方案取代专有的同步与云�
 <!--- header STOP from tools/include/markdown/STC001-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Media → Syncthing** 安装
+从 **[armbian-config](../config/index.md) → Software → Media → Syncthing** 安装
 
 该应用没有独立镜像。[先安装 Armbian 系统镜像](index.md#how-to-install-an-app)，然后再安装应用。如需应用帮助，请[阅读其文档](https://docs.syncthing.net/)。
 

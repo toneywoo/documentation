@@ -14,7 +14,7 @@ description: "面向单板计算机的 Armbian 高级配置：通过 armbian-con
 
 ## 键盘布局
 
-这通常由 [_armbian-config_](../config/localisation.md#change-keyboard-layout) 处理。个别特殊情况也可以用以下命令更改键盘布局：
+这通常由 [_armbian-config_](../config/localisation.md#更改键盘布局) 处理。个别特殊情况也可以用以下命令更改键盘布局：
 
 ```sh
 dpkg-reconfigure keyboard-configuration
@@ -33,7 +33,7 @@ localectl set-keymap br-abnt2
 
 ## 系统语言
 
-这通常由 [_armbian-config_](../config/localisation.md#change-locales-reconfigure-the-language-and-character-set) 处理。如有必要，可以用系统工具处理：对 [Debian](https://wiki.debian.org/ChangeLanguage) 运行：
+这通常由 [_armbian-config_](../config/localisation.md#更改区域设置重新配置语言与字符集) 处理。如有必要，可以用系统工具处理：对 [Debian](https://wiki.debian.org/ChangeLanguage) 运行：
 
 ```sh
 dpkg-reconfigure locales
@@ -55,7 +55,7 @@ dpkg-reconfigure console-setup
 
 ## 时区
 
-这通常由 [_armbian-config_](../config/localisation.md#change-global-timezone) 处理。如有必要，也可以运行：
+这通常由 [_armbian-config_](../config/localisation.md#更改全局时区) 处理。如有必要，也可以运行：
 
 ```sh
 dpkg-reconfigure tzdata
@@ -183,7 +183,7 @@ Zswap 的表现比 ZRAM 加“磁盘 swap”并行组合好得多。
 
 ## 切换或降级内核
 
-这通常由 [_armbian-config_](../config/kernel.md#alternative-kernels) 处理。
+这通常由 [_armbian-config_](../config/kernel.md#备用内核) 处理。
 
 ```bash
 armbian-config --cmd KER001

@@ -36,7 +36,7 @@ Redis 在各行业和平台上被广泛用于实时应用、缓存层、会话�
 <!--- header STOP from tools/include/markdown/REDIS1-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Database → Redis** 安装
+从 **[armbian-config](../config/index.md) → Software → Database → Redis** 安装
 
 该应用没有独立镜像。[先安装 Armbian 系统镜像](index.md#how-to-install-an-app)，然后再安装应用。如需应用帮助，请[阅读其文档](https://redis.io/docs/)。
 

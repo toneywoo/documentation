@@ -58,7 +58,7 @@ BUILD_DESKTOP="no"
 目录并编辑；要*禁用*一个，就在那里创建一个同名空文件。
 
 !!! tip "创建与刷新补丁"
-    与其手工编辑 `.patch` 文件，不如使用交互式的[补丁命令](commands/advanced/)
+    与其手工编辑 `.patch` 文件，不如使用交互式的[补丁命令](commands/advanced.md)
     —— `kernel-patch`、`uboot-patch`、`atf-patch`、`crust-patch`——它们会暂停
     构建，让你编辑源码，然后替你写出 diff；以及 `rewrite-kernel-patches` /
     `rewrite-uboot-patches`，用于针对更新的源码刷新一组现有补丁。
@@ -74,7 +74,7 @@ BUILD_DESKTOP="no"
 ```
 
 所以对于上面的例子，你要提供 `userpatches/linux-rockchip64-current.config`。
-也可以改用 [`kernel-config`](commands/basic/) 命令交互式地编辑它。
+也可以改用 [`kernel-config`](commands/basic.md) 命令交互式地编辑它。
 
 ## 家族（源码）覆盖
 

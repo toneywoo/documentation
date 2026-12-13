@@ -11,7 +11,7 @@ comments: true
 # 全网广告拦截服务器
 
 
-通过 [`armbian-config`](../../config/index.md) 或以下页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或以下页面安装并配置这些应用：
 
 - [AdGuardHome](adguardhome.md) — AdGuardHome DNS 黑洞
 - [Pi-hole](pi-hole.md) — 支持 Unbound 的 Pi-hole DNS 广告拦截器

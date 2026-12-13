@@ -47,4 +47,4 @@ Armbian Imager 是一款**轻量级原生烧写工具**，既支持**先选择�
 
 从**[选择 Armbian 镜像](choosing-an-image.md)**开始。
 
-还没有板子？你可以先在 [QEMU 里试用镜像](../../build-framework/testing-with-qemu.md)，确认能启动再烧写任何东西。
+还没有板子？你可以先在 [QEMU 里试用镜像](../build-framework/testing-with-qemu.md)，确认能启动再烧写任何东西。

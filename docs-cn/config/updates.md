@@ -108,7 +108,7 @@ armbian-config --cmd STD001
 1. **备份你的数据**（系统与配置）。  
 2. 升级生产系统前，**先在备用设备或 SD 卡上测试**。  
 3. **阅读目标发行版的官方发行说明**：  
-- [Armbian FAQ：我可以升级我的用户空间版本吗（比如 Bookworm→Trixie 或 Jammy→Noble）？](../../user-guide/faq.md#can-i-upgrade-my-userspace-flavor-like-bookworm-trixie-or-jammy-noble)  
+- [Armbian FAQ：我可以升级我的用户空间版本吗？](../user-guide/faq.md#我能升级用户空间的发行版风味吗比如-bookworm--trixie-或-noble--resolute)  
 - [Debian 升级说明](https://www.debian.org/releases/trixie/release-notes/upgrading.en.html)  
 - [Ubuntu 发行版升级指南](https://documentation.ubuntu.com/server/how-to/software/upgrade-your-release/)  
 4. **确保你有控制台访问**（串口、HDMI + 键盘、SSH）。  

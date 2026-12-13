@@ -11,6 +11,6 @@ comments: true
 # 打印与 3D 打印工具
 
 
-通过 [`armbian-config`](../../config/index.md) 或从下面的页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或从下面的页面安装并配置这些应用：
 
 - [OctoPrint](octoprint.md) — OctoPrint 基于 Web 的 3D 打印机管理工具

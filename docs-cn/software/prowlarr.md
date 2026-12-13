@@ -26,7 +26,7 @@ Prowlarr 是一个索引器管理器/代理，构建在流行的 arr 系列 .net
 <!--- header STOP from tools/include/markdown/PRW001-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Downloaders → Prowlarr** 安装
+从 **[armbian-config](../config/index.md) → Software → Downloaders → Prowlarr** 安装
 
 该应用没有独立镜像。[先安装 Armbian 系统镜像](index.md#how-to-install-an-app)，然后再安装应用。如需应用帮助，请[阅读其文档](https://prowlarr.com/)。
 

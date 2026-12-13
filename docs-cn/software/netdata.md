@@ -26,7 +26,7 @@ Netdata 是一款部分开源的工具，用于收集实时指标，如 CPU 使�
 <!--- header STOP from tools/include/markdown/NTD001-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Monitoring → Netdata** 安装
+从 **[armbian-config](../config/index.md) → Software → Monitoring → Netdata** 安装
 
 该应用没有独立镜像。[先安装 Armbian 系统镜像](index.md#how-to-install-an-app)，然后再安装应用。如需应用帮助，请[阅读其文档](https://learn.netdata.cloud/)。
 

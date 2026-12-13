@@ -57,7 +57,7 @@ sudo apt -y install armbian-config
 
 ## 贡献
 
-想为 Armbian Config 添加新特性、新软件条目或新配置模块？欢迎贡献——见[贡献指南](../../contribute/armbian-config.md)。改动请保持模块化、易于维护，这样评审与合并都会很快。
+想为 Armbian Config 添加新特性、新软件条目或新配置模块？欢迎贡献——见[贡献指南](../contribute/armbian-config.md)。改动请保持模块化、易于维护，这样评审与合并都会很快。
 
 ## 源码
 

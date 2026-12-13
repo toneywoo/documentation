@@ -43,7 +43,7 @@ NetBox 最初由 DigitalOcean 开发，被网络工程师和系统管理员广�
 <!--- header STOP from tools/include/markdown/NBOX01-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Management → NetBox** 安装
+从 **[armbian-config](../config/index.md) → Software → Management → NetBox** 安装
 
 该应用没有独立镜像。[先安装 Armbian 系统镜像](index.md#how-to-install-an-app)，然后再安装应用。如需应用帮助，请[阅读其文档](https://netbox.readthedocs.io/en/stable/)。
 

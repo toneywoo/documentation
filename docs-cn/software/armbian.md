@@ -11,7 +11,7 @@ comments: true
 # Armbian 基础设施服务
 
 
-通过 [`armbian-config`](../../config/index.md) 或以下页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或以下页面安装并配置这些应用：
 
 - [CDN router](cdn-router.md) — 仓库镜像自动化路由
 - [GH runners](gh-runners.md) — 用于 Armbian 自动化的 GitHub 运行器

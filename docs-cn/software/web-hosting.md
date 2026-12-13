@@ -11,7 +11,7 @@ comments: true
 # Web 服务器、LEMP、反向代理与 Let's Encrypt SSL
 
 
-通过 [`armbian-config`](../../config/index.md) 或从下面的页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或从下面的页面安装并配置这些应用：
 
 - [SWAG](swag.md) — SWAG 反向代理
 - [Ghost](ghost.md) — Ghost CMS 安装

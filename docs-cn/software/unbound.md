@@ -25,7 +25,7 @@ Unbound 是一个高性能的开源 DNS 解析器。它主要为网络中的设�
 <!--- header STOP from tools/include/markdown/UNB001-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → DNS → Unbound** 安装
+从 **[armbian-config](../config/index.md) → Software → DNS → Unbound** 安装
 
 该应用没有独立镜像。[先安装 Armbian 系统镜像](index.md#how-to-install-an-app)，然后再安装应用。如需应用帮助，请[阅读其文档](https://unbound.docs.nlnetlabs.nl/en/latest/)。
 

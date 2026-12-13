@@ -10,7 +10,7 @@ comments: true
 # 用于测量负载与带宽的命令行网络工具
 
 
-通过 [`armbian-config`](../../config/index.md) 或从下面的页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或从下面的页面安装并配置这些应用：
 
 - [avahi-daemon](avahi-daemon.md) — avahi-daemon 通过 mDNS 广播主机名
 - [iperf3](iperf3.md) — iperf3 带宽测量工具

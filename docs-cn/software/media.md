@@ -11,7 +11,7 @@ comments: true
 # 媒体服务器、整理器与编辑器
 
 
-通过 [`armbian-config`](../../config/index.md) 或以下页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或以下页面安装并配置这些应用：
 
 - [Emby](emby.md) — Emby 整理视频、音乐、直播电视和照片
 - [Filebrowser](filebrowser.md) — Filebrowser 提供可通过浏览器访问的基于 Web 的文件管理器

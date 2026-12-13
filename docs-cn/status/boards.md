@@ -8,7 +8,7 @@ description: "Armbian 测试数据中心里的板子——哪些在运行、哪�
 
 # 数据中心板卡
 
-Armbian [测试数据中心](../../contribute/datacenter/index.md)里的板子。
+Armbian [测试数据中心](../contribute/datacenter.md)里的板子。
 这份清单由核对 action（autotests 仓库中的 `Inventory: scan & reconcile`）刷新：
 它扫描数据中心并提出一个 PR 来更新表格——与
 [Wi-Fi 性能](wifi-performance.md)结果背后的机制相同。

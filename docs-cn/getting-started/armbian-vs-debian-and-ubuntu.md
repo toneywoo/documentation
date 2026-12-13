@@ -20,9 +20,9 @@ description: "单板计算机上的 Armbian、Debian 与 Ubuntu 对比：保留�
 | --- | --- | --- | --- |
 | 用户空间与包管理器 | Debian、`apt` | Ubuntu、`apt` | **Debian *或* Ubuntu，`apt`** &mdash; 你来选 |
 | 主要目标 | 服务器、桌面、x86 与官方 ARM 移植 | 云、桌面、x86 与认证 ARM | **SBC 优先** &mdash; [约 400 种 ARM/RISC-V 板子](https://www.armbian.com/download/)，服务器与桌面 &mdash; 另有云 UEFI [x86-64](https://www.armbian.com/uefi-x86/)/[arm64](https://www.armbian.com/uefi-arm64/) |
-| 你的板子的内核 | 通用的；在 SBC 上往往没有或未经加速 | 通用的；官方镜像仅限少数板子 | **[按板子家族优化的内核](../status/package-repository.md#kernel-families)**，基于主线（`current` 跟随 Linux LTS），另有 `vendor`、`legacy` 与 `edge` 可选 |
+| 你的板子的内核 | 通用的；在 SBC 上往往没有或未经加速 | 通用的；官方镜像仅限少数板子 | **[按板子家族优化的内核](../status/package-repository.md#内核家族)**，基于主线（`current` 跟随 Linux LTS），另有 `vendor`、`legacy` 与 `edge` 可选 |
 | 无线（Wi-Fi/蓝牙）驱动 | 仅主线内核自带的 | 主线内核，外加少量 | **大量额外 out-of-tree 驱动内置于内核** &mdash; [开箱即用](../status/wifi-performance.md)，无需 DKMS |
-| 引导器、设备树、板子点亮 | 自己来 | 自己来 | 为受支持板子**提供并维护**（按[支持等级](../../contribute/board-support-rules.md)） |
+| 引导器、设备树、板子点亮 | 自己来 | 自己来 | 为受支持板子**提供并维护**（按[支持等级](../contribute/board-support-rules.md)） |
 | 适配你这块 SBC 的镜像 | 很少现成 | 仅限部分板子 | **开箱即烧**、经压缩、[首次启动自动扩展](../index.md#主要特性) |
 | 开箱即用的 SBC 调校 | 无 | 无 | **[zram 压缩日志、调校过的 I/O 调度器、DVFS、swap 调校、近乎只读的 root](../index.md#主要特性)** |
 | 引导式硬件与软件配置 | 标准工具 | 标准工具 | **[armbian-config](../config/index.md)** 菜单驱动工具 |
@@ -40,7 +40,7 @@ Armbian 镜像是**精简、标准的 Debian 或 Ubuntu 用户空间**，带着�
 
 ### 设计上以内核为先
 
-Armbian 是一个**以内核为先的发行版**。通用发行版把内核当作一个可替换的软件包，只发布一个通用构建；Armbian 则把**板子的内核放在项目的中心**：大多数 SBC 没有现成的主线镜像，而存在通用内核的地方，加速单元、网络、视频或外设往往处于未启用状态。Armbian 在[许多内核家族](../status/package-repository.md#kernel-families)上**独立开发和维护内核并提供长期支持**，负责引导器、设备树与板子补丁，并让你按板子在 **vendor、current、edge 与 legacy** 分支之间切换 &mdash; 见[选择镜像](choosing-an-image.md#vendorcurrentedge-还是-legacy)。用户空间刻意保持为**原生的 Debian 或 Ubuntu**，让随硬件变化的部分 &mdash; 内核 &mdash; 恰好是 Armbian 工程师负责的部分。
+Armbian 是一个**以内核为先的发行版**。通用发行版把内核当作一个可替换的软件包，只发布一个通用构建；Armbian 则把**板子的内核放在项目的中心**：大多数 SBC 没有现成的主线镜像，而存在通用内核的地方，加速单元、网络、视频或外设往往处于未启用状态。Armbian 在[许多内核家族](../status/package-repository.md#内核家族)上**独立开发和维护内核并提供长期支持**，负责引导器、设备树与板子补丁，并让你按板子在 **vendor、current、edge 与 legacy** 分支之间切换 &mdash; 见[选择镜像](choosing-an-image.md#vendorcurrentedge-还是-legacy)。用户空间刻意保持为**原生的 Debian 或 Ubuntu**，让随硬件变化的部分 &mdash; 内核 &mdash; 恰好是 Armbian 工程师负责的部分。
 
 ### 拿来即用的无线与网络
 
@@ -60,7 +60,7 @@ Armbian 分发的操作系统**为 SBC 与闪存介质调校过**：镜像压缩
 
 ### 有人和规则做后盾
 
-每个官方稳定构建都**经过充分测试**，由指名的**[按板子维护者](https://www.armbian.com/authors)**维护，遵循明确的[板卡支持规则](../../contribute/board-support-rules.md)，区分标准支持与社区维护。Armbian 镜像也是**许多第三方构建者的直接基底**。
+每个官方稳定构建都**经过充分测试**，由指名的**[按板子维护者](https://www.armbian.com/authors)**维护，遵循明确的[板卡支持规则](../contribute/board-support-rules.md)，区分标准支持与社区维护。Armbian 镜像也是**许多第三方构建者的直接基底**。
 
 ### 从用户成长为构建者
 

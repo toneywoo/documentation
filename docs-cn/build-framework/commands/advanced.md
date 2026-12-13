@@ -137,7 +137,7 @@ description: "Armbian 高级构建命令：创建与重写内核、U-Boot、ATF 
 **output/patch/u-boot-${LINUXFAMILY}-${[BRANCH](../switches/target.md#branch)}.patch**。
 要在后续构建中使用它们，必须把它们拷贝到 patch/u-boot 目录中相应的
 目录里。
-见：[用户提供的补丁](../user-configurations.md#user-provided-patches)
+见：[用户提供的补丁](../user-configurations.md#补丁)
 
 工作树与索引中任何未提交的改动都会被提交，
 以建立干净的工作树。

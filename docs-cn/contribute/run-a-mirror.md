@@ -6,7 +6,7 @@ description: "如何贡献一个 Armbian 镜像源：搭建 HTTPS 主机，通�
 
 # 运营一个镜像源
 
-Armbian 的下载由重定向器（redirector）背后的一群社区镜像源提供服务。如果你能托管一个，方法如下。你可以在状态页上看到[当前的镜像源以及这个系统是如何运作的](../../status/mirrors.md)。
+Armbian 的下载由重定向器（redirector）背后的一群社区镜像源提供服务。如果你能托管一个，方法如下。你可以在状态页上看到[当前的镜像源以及这个系统是如何运作的](../status/mirrors.md)。
 
 ## 1. 搭建 HTTP(S) 主机
 

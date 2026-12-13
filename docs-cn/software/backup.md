@@ -11,6 +11,6 @@ comments: true
 # 数据备份方案
 
 
-通过 [`armbian-config`](../../config/index.md) 或以下页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或以下页面安装并配置这些应用：
 
 - [Duplicati](duplicati.md) — Duplicati 安装

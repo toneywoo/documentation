@@ -26,7 +26,7 @@ MySQL 是世界上最广泛使用的开源数据库服务器之一。数十年�
 <!--- header STOP from tools/include/markdown/MYSQL1-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Database → MySQL** 安装
+从 **[armbian-config](../config/index.md) → Software → Database → MySQL** 安装
 
 该应用没有独立镜像。[先安装 Armbian 系统镜像](index.md#how-to-install-an-app)，然后再安装应用。如需应用帮助，请[阅读其文档](https://hub.docker.com/_/mysql)。
 

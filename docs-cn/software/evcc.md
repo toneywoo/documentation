@@ -26,7 +26,7 @@ evcc 是一套聚焦电动出行的能源管理系统。该软件控制你的 EV
 <!--- header STOP from tools/include/markdown/EVCC01-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Home Automation → EVCC** 安装
+从 **[armbian-config](../config/index.md) → Software → Home Automation → EVCC** 安装
 
 该应用没有独立镜像。请先[安装 Armbian 系统镜像](index.md#how-to-install-an-app)，再安装应用。如需应用方面的帮助，请[阅读其文档](https://docs.evcc.io/en)。
 

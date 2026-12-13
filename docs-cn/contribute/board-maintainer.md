@@ -9,7 +9,7 @@ description: "成为 Armbian 板子维护者：申请步骤、要求，以及为
 
 ## 如何成为维护者？
 
-如果你有兴趣担任维护者，请先阅读[板卡支持规则](../../contribute/board-support-rules.md)。然后申请加入 [board-maintainers 团队](https://github.com/orgs/armbian/teams/board-maintainers)，等待批准。具体步骤见[申请访问权限](datacenter.md#申请访问权限-requesting-access)，包括你首先需要获得的组织成员身份。批准后你会被加入我们的基础设施。为此我们需要[补充信息](https://www.armbian.com/update-data/)来完成你的注册流程。
+如果你有兴趣担任维护者，请先阅读[板卡支持规则](board-support-rules.md)。然后申请加入 [board-maintainers 团队](https://github.com/orgs/armbian/teams/board-maintainers)，等待批准。具体步骤见[申请访问权限](datacenter.md#申请访问权限-requesting-access)，包括你首先需要获得的组织成员身份。批准后你会被加入我们的基础设施。为此我们需要[补充信息](https://www.armbian.com/update-data/)来完成你的注册流程。
 
 !!! question "要求？"
 
@@ -54,7 +54,7 @@ description: "成为 Armbian 板子维护者：申请步骤、要求，以及为
 
 ## 发布期间
 
-发布会议大约每年举行四次，在每个发布版本前大约一个月（二月底、五月、八月、十一月），见[发布模型](../../releases/release-model.md)。出席是可选的，但你**必须**为每个发布候选版本签核确认你的板子已测试、可以发布。
+发布会议大约每年举行四次，在每个发布版本前大约一个月（二月底、五月、八月、十一月），见[发布模型](../releases/release-model.md)。出席是可选的，但你**必须**为每个发布候选版本签核确认你的板子已测试、可以发布。
 
 ## Issue 优先级
 

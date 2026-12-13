@@ -26,7 +26,7 @@ Webmin 是一个面向类 Unix 服务器的、基于 Web 的系统管理工具�
 <!--- header STOP from tools/include/markdown/WBM001-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Management → Webmin** 安装
+从 **[armbian-config](../config/index.md) → Software → Management → Webmin** 安装
 
 该应用没有独立镜像。[先安装 Armbian 系统镜像](index.md#how-to-install-an-app)，然后再安装应用。如需应用帮助，请[阅读其文档](https://forum.armbian.com/)。
 

@@ -11,7 +11,7 @@ comments: true
 # SQL 数据库服务器与 Web 界面管理器
 
 
-通过 [`armbian-config`](../../config/index.md) 或以下页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或以下页面安装并配置这些应用：
 
 - [MySQL](mysql.md) — MySQL SQL 数据库服务器
 - [Mariadb](mariadb.md) — Mariadb SQL 数据库服务器

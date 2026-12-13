@@ -11,7 +11,7 @@ comments: true
 # 影视、剧集、音乐与字幕下载应用
 
 
-通过 [`armbian-config`](../../config/index.md) 或以下页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或以下页面安装并配置这些应用：
 
 - [Bazarr](bazarr.md) — 面向 Sonarr 与 Radarr 的 Bazarr 自动字幕下载器
 - [Deluge](deluge.md) — Deluge BitTorrent 客户端

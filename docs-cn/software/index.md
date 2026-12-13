@@ -32,7 +32,7 @@ description: "使用 armbian-config 在 Armbian 单板计算机上安装自托�
 - **一条命令安装**，带合理的默认值  
 - 卸载后**不留残余文件或悬空容器**  
 - 通过 Docker 网络和卷映射实现**服务隔离**  
-- **支持手动与自动更新**，[包括容器镜像刷新](../../config/updates.md#docker-images)
+- **支持手动与自动更新**，[包括容器镜像刷新](../config/updates.md#docker-images)
 - 每日测试的 [CI 流水线](https://github.com/armbian/configng/actions/workflows/unit-tests.yml)确保软件定义始终可靠，并与最新系统变更保持兼容  
 
 所有配置都经过精简，**开箱即用**，减少手动干预或深厚技术知识的需要。

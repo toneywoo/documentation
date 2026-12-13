@@ -96,7 +96,7 @@ Wallos 是一个自托管的财务跟踪与订阅管理应用。它帮助你在�
 <!--- header STOP from tools/include/markdown/WAL001-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Finance → Wallos** 安装
+从 **[armbian-config](../config/index.md) → Software → Finance → Wallos** 安装
 
 该应用没有独立镜像。[先安装 Armbian 系统镜像](index.md#how-to-install-an-app)，然后再安装应用。如需应用帮助，请[阅读其文档](https://forum.armbian.com/)。
 

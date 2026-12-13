@@ -11,7 +11,7 @@ comments: true
 # 远程文件与管理工具
 
 
-通过 [`armbian-config`](../../config/index.md) 或以下页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或以下页面安装并配置这些应用：
 
 - [Cockpit](cockpit.md) — Cockpit 操作系统与虚拟机管理工具
 - [Proxmox VE](proxmox-ve.md) — Proxmox VE 虚拟化平台（保留 Armbian 内核）

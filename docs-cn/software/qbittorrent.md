@@ -26,7 +26,7 @@ qBittorrent 项目旨在提供 µTorrent 的开源软件替代品。qBittorrent 
 <!--- header STOP from tools/include/markdown/QBT001-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Downloaders → qBittorrent** 安装
+从 **[armbian-config](../config/index.md) → Software → Downloaders → qBittorrent** 安装
 
 该应用没有独立镜像。[先安装 Armbian 系统镜像](index.md#how-to-install-an-app)，然后再安装应用。如需应用帮助，请[阅读其文档](https://github.com/qbittorrent/qBittorrent/wiki/)。
 

@@ -37,7 +37,7 @@ Armbian 把构建产物和 git 树存储在 `ghcr.io` 上。带有很多 runner 
 <!--- header STOP from tools/include/markdown/REG001-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Management → registry-cache** 安装
+从 **[armbian-config](../config/index.md) → Software → Management → registry-cache** 安装
 
 该应用没有独立镜像。[先安装 Armbian 系统镜像](index.md#how-to-install-an-app)，然后再安装应用。如需应用帮助，请[阅读其文档](https://distribution.github.io/distribution/recipes/mirror/)。
 

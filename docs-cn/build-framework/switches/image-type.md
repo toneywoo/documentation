@@ -66,6 +66,6 @@ Armbian 构建三种镜像变体，用下面两个开关选择：**minimal** 纯
 - `nas`：带大块流式写入的文件服务器
 - `none`：不应用任何调校配置
 
-镜像在首次启动时应用的 [armbian-config 调校配置](../../config/storage.md#tuning-profile)。
+镜像在首次启动时应用的 [armbian-config 调校配置](../../config/storage.md#调校配置文件)。
 该配置设定 swappiness、dirty 限制、回写间隔、ext4 commit 间隔以及 CPU
 能源偏好。之后可用 `armbian-config` 更改。

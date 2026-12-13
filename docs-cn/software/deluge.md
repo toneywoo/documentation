@@ -26,7 +26,7 @@ Deluge⁠ 是一款轻量级、自由软件、跨平台的 BitTorrent 客户端�
 <!--- header STOP from tools/include/markdown/DEL001-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Downloaders → Deluge** 安装
+从 **[armbian-config](../config/index.md) → Software → Downloaders → Deluge** 安装
 
 该应用没有独立镜像。请先[安装 Armbian 系统镜像](index.md#how-to-install-an-app)，再安装应用。如需应用方面的帮助，请[阅读其文档](https://deluge-torrent.org/userguide/)。
 

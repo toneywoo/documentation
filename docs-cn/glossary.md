@@ -70,3 +70,37 @@
 | issue | issue | 不译 |
 | wiki / forum | 论坛 | |
 | tip / warning / note | 提示 / 警告 / 注意 | mkdocs 警示块 |
+| tier | 档位 | 镜像档（Minimal/Mid/Full）与桌面安装档 |
+| meta-package | 元软件包 | |
+| sign-off | 签核（sign-off） | |
+| redirector / flusher thread | 重定向器 / 刷写线程 | |
+| dirty page / writeback / page cache | 脏页 / 回写 / 页缓存 | |
+| board family | 板卡家族 | |
+| bring-up | 点亮（bring-up） | 硬件语境 |
+| governor | 调速器（governor） | |
+| stanza | 小节（stanza） | |
+| artifact | 构件 | |
+| re-key (LUKS) | 重新加密（re-key） | |
+| UKI (Unified Kernel Image) | 统一内核镜像（UKI） | |
+| escape hatch | 逃生门 | |
+| niceness | 调度优先级（niceness） | |
+| headroom | 余量 | |
+| distro-boot / ramdisk | 保留英文 | |
+| runner (CI) | 保留英文 | GitHub Actions/CI 语境 |
+| envelope budgeting | 信封预算法 | |
+| pastebin | 粘贴板 | |
+| sinkhole | （DNS）黑洞 | |
+| self-hosted | 自托管 | |
+| homelab | 家庭实验室 | |
+| reverse proxy | 反向代理 | |
+| newsgroup | 新闻组 | |
+| switch (CLI) | 开关 | |
+| passthrough | 直通 | |
+| dashboard | 仪表盘 | |
+| start page | 起始页 | |
+| bind mount | bind 挂载 | |
+| hit-rate | 命中率 | |
+| dependency hell | 依赖地狱 | |
+| Add-ons | 插件（Add-ons） | |
+| VPN (Virtual Private Network) | 虚拟专用网络（VPN） | software/vpn 枢纽页 H1 用此译名 |
+| supervised | 保留英文 | HA 安装方式语境 |

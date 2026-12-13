@@ -11,7 +11,7 @@ comments: true
 # Docker 容器化与 KVM 虚拟机
 
 
-通过 [`armbian-config`](../../config/index.md) 或以下页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或以下页面安装并配置这些应用：
 
 - [Docker](docker.md) — Docker
 - [Portainer](portainer.md) — Portainer 容器管理平台

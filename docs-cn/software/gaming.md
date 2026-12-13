@@ -11,7 +11,7 @@ comments: true
 # 游戏客户端与兼容工具
 
 
-通过 [`armbian-config`](../../config/index.md) 或以下页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或以下页面安装并配置这些应用：
 
 - [Steam](steam.md) — Steam 安装
 - [Heroic Launcher](heroic-launcher.md) — Heroic Launcher 安装

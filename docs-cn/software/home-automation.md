@@ -11,7 +11,7 @@ comments: true
 # 控制家用电器的家庭自动化
 
 
-通过 [`armbian-config`](../../config/index.md) 或以下页面安装并配置这些应用：
+通过 [`armbian-config`](../config/index.md) 或以下页面安装并配置这些应用：
 
 - [Domoticz](domoticz.md) — 开源的 Domoticz 家庭自动化
 - [EVCC](evcc.md) — EVCC - 太阳能充电自动化

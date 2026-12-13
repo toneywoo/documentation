@@ -35,7 +35,7 @@ Duplicati 提供强大的功能，例如强 AES-256 加密、备份计划，以�
 <!--- header STOP from tools/include/markdown/DPL001-header.md --->
 
 
-从 **[armbian-config](../../config/index.md) → Software → Backup → Duplicati** 安装
+从 **[armbian-config](../config/index.md) → Software → Backup → Duplicati** 安装
 
 该应用没有独立镜像。请先[安装 Armbian 系统镜像](index.md#how-to-install-an-app)，再安装应用。如需应用方面的帮助，请[阅读其文档](https://prev-docs.duplicati.com/en/latest/)。
 

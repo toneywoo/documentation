@@ -9,7 +9,7 @@ description: "Armbian 镜像源网络：重定向器将每次下载路由到最�
 # 镜像源
 
 [Armbian 镜像源系统](https://github.com/armbian/armbian-router)高效分发文件，按地理邻近度与服务器健康状况把每位用户路由到最佳可用服务器。
-从下表挑一个就近的镜像源，或继续读下去了解系统如何工作。想托管镜像源？见[**运行镜像源**](../../contribute/run-a-mirror/index.md)。
+从下表挑一个就近的镜像源，或继续读下去了解系统如何工作。想托管镜像源？见[**运行镜像源**](../contribute/run-a-mirror.md)。
 
 <!-- mirrors:start -->
 ## 当前镜像源
@@ -74,4 +74,4 @@ description: "Armbian 镜像源网络：重定向器将每次下载路由到最�
 
 ## 托管镜像源
 
-想帮忙承担 Armbian 的下载流量？见[**运行镜像源**](../../contribute/run-a-mirror/index.md)，了解要求、`rsync` 同步命令以及如何注册你的服务器。
+想帮忙承担 Armbian 的下载流量？见[**运行镜像源**](../contribute/run-a-mirror.md)，了解要求、`rsync` 同步命令以及如何注册你的服务器。
