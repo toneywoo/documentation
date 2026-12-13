@@ -33,11 +33,11 @@
 
 | 批次 | 范围 | 规模 | 状态 |
 | --- | --- | --- | --- |
-| B1 入门与用户 | docs/ 根 4 篇、getting-started 10、community 3、user-guide 5 | 22 篇 / 约 90KB | 进行中 |
-| B2 配置与贡献 | config 9、contribute 9 | 18 篇 / 约 146KB | 未开始 |
-| B3 构建框架 | build-framework 30 | 30 篇 / 约 294KB | 未开始 |
-| B4 软件页 | software 92 | 92 篇 / 约 238KB | 未开始 |
-| B5 版本与状态 | releases 11、status 8 | 19 篇 / 约 1033KB | 未开始 |
+| B1 入门与用户 | docs/ 根 4 篇、getting-started 10、community 3、user-guide 5 | 22 篇 / 约 90KB | **完成**（2026-12-13） |
+| B2 配置与贡献 | config 9、contribute 9 | 18 篇 / 约 146KB | **完成**（2026-12-13） |
+| B3 构建框架 | build-framework 30 | 30 篇 / 约 294KB | **完成**（2026-12-13） |
+| B4 软件页 | software 92 | 92 篇 / 约 238KB | **完成**（2026-12-13） |
+| B5 版本与状态 | releases 11、status 8 | 19 篇 / 约 1033KB | **完成**（2026-12-13） |
 
 ## 翻译约定
 
