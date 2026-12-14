@@ -1,7 +1,7 @@
 # Armbian 文档中文译本：索引与约定
 
 本目录（`docs-cn/`）是 `armbian/documentation`（docs.armbian.com 站点源码）的中文翻译镜像，供中文读者快速上手与查阅。
-译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `065b01c5`（跟踪 armbian/documentation，2026-12-13）。
+译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `6195421a`（跟踪 armbian/documentation，2026-12-14 随上游 main 同步；首批译文基线为 `065b01c5`，2026-12-13）。
 
 ## 组织约定
 
@@ -46,6 +46,10 @@
 - 表格、代码块、命令行示例原样保留，仅译表头与说明文字。
 - 版本号、日期、下载链接、硬件型号逐字保留。
 - Armbian 特有的页面结构（标题 → 用途 → 步骤 → 参见）保持与原文一致，锚点改写后需全树校验。
+
+## 同步记录
+
+- 2026-12-14：`065b01c5` → `6195421a`（2 个提交，均为 CI 自动生成页的数字刷新）。status/build-machinery.md——在线 runner 数 286 → 216；status/package-repository.md——生成时间戳 2026-12-12 21:16 → 2026-12-13 20:37 UTC、五个 Suites 的更新日期 Fri, 11 Dec → Sun, 13 Dec 2026。对应两篇译文已更新并改头注。
 
 ## 同步约定
 
