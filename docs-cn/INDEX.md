@@ -1,7 +1,7 @@
 # Armbian 文档中文译本：索引与约定
 
 本目录（`docs-cn/`）是 `armbian/documentation`（docs.armbian.com 站点源码）的中文翻译镜像，供中文读者快速上手与查阅。
-译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `ea700ac`（跟踪 armbian/documentation，2026-12-15 随上游 main 同步；此前 `6195421a`，2026-12-14；首批译文基线为 `065b01c5`，2026-12-13）。
+译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `67bfae71`（跟踪 armbian/documentation，2026-12-16 随上游 main 同步；此前 `ea700ac`，2026-12-15；首批译文基线为 `065b01c5`，2026-12-13）。
 
 ## 组织约定
 
@@ -48,6 +48,8 @@
 - Armbian 特有的页面结构（标题 → 用途 → 步骤 → 参见）保持与原文一致，锚点改写后需全树校验。
 
 ## 同步记录
+
+- 2026-12-16：`ea700ac` → `67bfae71`（1 个提交："First-run wizard: desktop, kernel and encrypted install" #1861）。两篇变动并重译、改头注：first-boot-and-login.md——新增"桌面与内核"节（Desktop 软件包集合、Kernel 的 current/edge/legacy/vendor 四分支、文本向导 Left/Right 换分支、live ISO 的 Advanced）、"加密磁盘"节（口令/密钥文件/安全密钥解锁、恢复 U 盘、带连字符的恢复密钥）与"安全密钥"节（屏幕/锁屏/sudo/su/polkit 触碰登录，SSH、Cockpit、xrdp 与串口不响应，armbian-security-key 命令、Lock on removal、YubiKey OTP 的取舍）；description 加桌面与内核、FIDO2 解锁登录一句；设置步骤 Customize 条加 Desktop/Kernel、Install 条改为"另一个驱动器"并加 Advanced 全新安装与 live ISO 文本向导加密；GitHub 登录新增 FIDO2 推送密钥段（60 分钟免触碰）；图形向导加桌面/内核两截图、文本向导加内核步骤截图。install-to-internal-storage.md——"从首次运行向导复制"节改写（任意可启动驱动器含 USB、Install next to Windows、Erase all data、Advanced 全新安装含文件系统与加密、文本向导无 Advanced 但 live ISO 确认后提供加密、live ISO 文件系统改为 armbian-install 默认）；新增"加密自首次运行向导"节（四种解锁方式、三次触碰的含义、恢复密钥 8 组 5 位数字、U 盘写入 armbian-recovery-<id>.key、文本向导 w/p 键与 Enter 不关机的原因）与"在 Windows 旁边安装（自首次运行向导）"节；"加密 root（LUKS）"节加 key 解锁方式与两次触碰、恢复密钥、U 盘、命令行 --security-key/--autounlock/--recovery-key-file、enroll-disk 后加与 LUKS re-key 注意；新增"丢失的安全密钥、恢复密钥或恢复 U 盘"节（吊销步骤与 systemd-cryptenroll/cryptsetup/armbian-install 命令）。docs/images/ 新增 15 张截图，译文引用指向原仓库图片路径。glossary 补安全密钥/恢复密钥/口令三术语。
 
 - 2026-12-15：`6195421a` → `ea700ac`（4 个提交，均为 CI 自动生成页的数字刷新）。status/build-machinery.md——在线 runner 数 216 → 280；status/download-images.md——镜像资产 2256 → 2248、生成时间戳 2026-12-07 → 2026-12-15、Download 通道 977 → 969 与发布线 26.11.5 → 26.11.7、非标准板子 2 → 1（移除 orangepi-cm5）、新增"无视频输出的板子却有桌面镜像"一节（radxa-e20c）；status/package-repository.md——生成时间戳 2026-12-13 → 2026-12-14、五个 Suites 的更新日期 Sun, 13 Dec → Mon, 14 Dec 2026。对应三篇译文已更新并改头注。
 

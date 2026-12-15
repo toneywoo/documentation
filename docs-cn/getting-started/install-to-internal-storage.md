@@ -1,10 +1,10 @@
 ---
 title: 安装到内置存储
 seo_title: "把 Armbian 安装到 eMMC、SSD、NVMe 或 UFS"
-description: "用 armbian-install 把 Armbian 从 SD 卡搬走，或在 UEFI 上从首次运行向导复制：eMMC、NVMe、SATA、USB 或 UFS 目标，SPI 引导，与 Windows 的 UEFI 双启动，btrfs 或 f2fs 根以及 LUKS 加密。"
+description: "用 armbian-install 把 Armbian 从 SD 卡搬走，或在 UEFI 上从首次运行向导复制：eMMC、NVMe、SATA、USB 或 UFS 目标，SPI 引导，与 Windows 的 UEFI 双启动，btrfs 或 f2fs 根，以及口令或 FIDO2 安全密钥的 LUKS 加密（也可自首次运行向导）。"
 ---
 
-> 译自 [docs/getting-started/install-to-internal-storage.md](../../docs/getting-started/install-to-internal-storage.md)｜基线 commit `065b01c5`｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/getting-started/install-to-internal-storage.md](../../docs/getting-started/install-to-internal-storage.md)｜基线 commit `67bfae71`（2026-12-16 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 安装到内置存储
 
@@ -39,7 +39,7 @@ description: "用 armbian-install 把 Armbian 从 SD 卡搬走，或在 UEFI 上
 
     ![选择根文件系统](../../docs/images/armbian-install-fs.png)
 
-5. **选择加密。** 你可以加密根文件系统。见[加密 root](#加密-root-luks)。
+5. **选择加密。** 你可以加密根文件系统。见[加密 root](#加密-rootluks)。
 
     ![加密根文件系统](../../docs/images/armbian-install-encrypt.png)
 
@@ -51,15 +51,24 @@ description: "用 armbian-install 把 Armbian 从 SD 卡搬走，或在 UEFI 上
 
 ## 从首次运行向导复制
 
-在 UEFI 系统上，首次运行向导会提议把系统复制到内置驱动器。该提议在设置完成后显示。其他系统还没有这个选项。当系统拥有足够大的内置驱动器（NVMe、SATA、eMMC 或 UFS）时，向导会显示这个提议。USB 驱动器不会显示。镜像只在设置结束后才扩展其根文件系统，所以复制保持较小。
+在 UEFI 系统上，首次运行向导会提议把系统复制到另一个驱动器。该提议在设置完成后显示。其他系统还没有这个选项。驱动器足够大、且计算机能从它启动时，向导就会显示它：NVMe、SATA、eMMC、UFS，也有 USB。镜像只在设置结束后才扩展其根文件系统，所以复制保持较小。
 
-1. **选择系统运行位置。** 继续从启动介质运行，或把系统复制到内置驱动器。选择继续用启动介质时，其根文件系统会扩展到介质的完整容量。
+1. **选择系统运行位置。** 继续从启动介质运行，或把系统复制到另一个驱动器。选择继续用启动介质时，其根文件系统会扩展到介质的完整容量。
 
     ![图形向导：安装到内置驱动器](../../docs/images/firstrun-gui-install.png)
 
-2. **确认。** 复制会擦除驱动器上的所有分区和所有数据。复制的就是当前这套系统：相同的分区、文件系统和加密。如果需要其他分区、其他文件系统或加密，请继续从启动介质运行并使用 `armbian-install`。
+    带 Windows 的驱动器还会显示 **Install next to Windows**。见[在 Windows 旁边安装](#在-windows-旁边安装自首次运行向导)。
+
+2. **确认。** 此步骤用于把系统复制到整个驱动器。复制会擦除驱动器上的所有分区和所有数据。选择 **Erase all data**。复制的就是当前这套系统：相同的分区、文件系统和加密。要使用自己的分区，请继续从启动介质运行并使用 `armbian-install`。
 
     ![图形向导：擦除驱动器](../../docs/images/firstrun-gui-erase.png)
+
+    **Advanced**（仅图形向导）做的是一次全新安装而不是复制：
+
+    * **File system**：`ext4`、`btrfs` 或 `f2fs`，以正在运行的内核支持为准。
+    * **Encryption**：加密的根文件系统。该行会打开自己的页面。见[加密自首次运行向导](#加密自首次运行向导)。
+
+    ![图形向导：带加密的高级安装](../../docs/images/firstrun-gui-advanced.png)
 
 3. **等待。** 向导先检查驱动器并保存已打开的文件，然后进度条显示复制过程。不要断电。
 
@@ -69,9 +78,9 @@ description: "用 armbian-install 把 Armbian 从 SD 卡搬走，或在 UEFI 上
 
     ![图形向导：复制完成](../../docs/images/firstrun-gui-copied.png)
 
-下次启动前移除启动介质：复制出来的系统和启动介质有相同的分区与文件系统 ID。
+复制之后，在下次启动前移除启动介质：复制出来的系统和启动介质有相同的分区与文件系统 ID。
 
-文本向导的步骤相同。确认时输入 `yes`：
+文本向导的步骤相同，没有 Advanced。在 live ISO 上，文本向导在确认后提供加密。确认时输入 `yes`：
 
 ![文本向导：安装到内置驱动器](../../docs/images/firstrun-text-install.png)
 
@@ -79,11 +88,63 @@ description: "用 armbian-install 把 Armbian 从 SD 卡搬走，或在 UEFI 上
 
 ![文本向导：复制完成](../../docs/images/firstrun-text-copied.png)
 
-在 live ISO 上，向导会改为安装系统：它创建带有 `ext4` 根文件系统的新分区。另一个选项 **Try without installing** 只把系统留在内存中：所有更改在断电时丢失。
+在 live ISO 上，向导会改为安装系统：它创建带有 `armbian-install` 默认文件系统的新分区。**Advanced** 里也有文件系统、加密，以及已安装系统的[桌面与内核](first-boot-and-login.md#桌面与内核)。另一个选项 **Try without installing** 只把系统留在内存中：所有更改在断电时丢失。
 
 从命令行做同样的复制：
 
     sudo armbian-install clone --target /dev/nvme0n1 --yes
+
+### 加密自首次运行向导
+
+选择 **Encrypt Armbian**。然后选择 Armbian 每次启动时如何解锁：
+
+* **Passphrase**：输入两遍。计算机每次启动时都会询问它。
+* **No passphrase**：每次启动时用一个密钥文件解锁 root。如果有人偷走驱动器，这起不到保护作用。
+* **Unlock with a FIDO security key ([YubiKey](https://link.amazon/B06zAnnZm))**：每次启动时触碰密钥。该选项只在插着 FIDO2 密钥时显示。此时口令输入框会隐藏。
+* **Also log in with a touch**：有安全密钥时默认开启。该密钥还用于登录、解锁锁屏与确认 `sudo`。见[安全密钥](first-boot-and-login.md#安全密钥)。
+
+![图形向导：用安全密钥加密](../../docs/images/firstrun-gui-encryption.png)
+
+用安全密钥时，安装过程会要求触碰密钥。每个提示都会说明是哪一次触碰、为什么：
+
+1. 密钥登记登录。这次触碰只用于 **Also log in with a touch**。
+2. 密钥生成磁盘密钥。
+3. 密钥确认磁盘密钥。
+
+密钥闪烁时触碰它。
+
+![图形向导：触碰安全密钥](../../docs/images/firstrun-gui-touch.png)
+
+最后，向导显示一个**恢复密钥**：8 组 5 位数字。没有安全密钥时，恢复密钥就能解锁 Armbian。把它写下来。向导只显示它一次。选择 **I wrote down the recovery key** 之后 **Power off** 才可用。
+
+![图形向导：恢复密钥](../../docs/images/firstrun-gui-recovery.png)
+
+你也可以把恢复密钥放在 FAT 或 exFAT 的 U 盘上。插上 U 盘，然后选择 **Write the recovery key to the USB stick**。U 盘会得到文件 `armbian-recovery-<id>.key`。插着这个 U 盘时，Armbian 不需要安全密钥就能启动。恢复密钥也要写下来：新的 U 盘需要它。把 U 盘保存在安全的地方、远离设备：它能解锁磁盘。
+
+![图形向导：U 盘上的恢复密钥](../../docs/images/firstrun-gui-recovery-usb.png)
+
+在文本向导中，**Left** 与 **Right** 选择加密方式：不加密、口令或 FIDO 安全密钥。下一步询问是否用触碰登录。
+
+![文本向导：加密](../../docs/images/firstrun-text-encryption.png)
+
+![文本向导：用触碰登录](../../docs/images/firstrun-text-login-touch.png)
+
+![文本向导：触碰安全密钥](../../docs/images/firstrun-text-touch.png)
+
+在最后一页，按 **w** 把恢复密钥写入 U 盘。写下恢复密钥之后按 **p** 关机。**Enter** 不会关机：[YubiKey](https://link.amazon/B06zAnnZm) 的一次触碰就能敲出 **Enter**。
+
+![文本向导：恢复密钥](../../docs/images/firstrun-text-recovery.png)
+
+### 在 Windows 旁边安装（自首次运行向导）
+
+**Install next to Windows** 保留 Windows 及其文件。Armbian 得到自己的分区。Windows 不被擦除。
+
+1. **选择 Armbian 的大小。** 安装先用空闲空间。只有空闲空间不够时 Windows 才会缩小。然后选择 **Make Windows smaller** 确认。先备份 Windows：这一步断电可能损坏 Windows。如果 Windows 无法缩小，向导会说明原因，例如 BitLocker 或快速启动。
+2. **等待，然后关机。** 下次启动时，在启动菜单中选择 Armbian 或 Windows。
+
+如果驱动器上有更早的 Linux 安装，第一页还提供 **Replace the Linux on** 该驱动器。Armbian 随后占据它的分区。Windows 不变。
+
+这里也有 **Advanced**。
 
 ## 启动模式
 
@@ -121,9 +182,81 @@ description: "用 armbian-install 把 Armbian 从 SD 卡搬走，或在 UEFI 上
 
 * **passphrase**：在控制台上输入口令。
 * **ssh**：在控制台或经 SSH 输入口令。initramfs 默认在 2022 端口运行 dropbear。先把你的公钥放进 `/root/.ssh/authorized_keys`。
+* **key**：触碰 FIDO2 安全密钥（例如 [YubiKey](https://link.amazon/B06zAnnZm)）解锁 root。没有安全密钥时，恢复密钥也能解锁 root。安装器只在系统支持时才显示这个选项。选择它之前先插上密钥。
 * **auto**：用 `/boot` 里的一个密钥文件解锁 root。如果有人偷走磁盘，这个选项起不到保护作用。
 
 ![选择解锁方式](../../docs/images/armbian-install-unlock.png)
+
+用 **key** 时，安装过程会要求触碰密钥两次：
+
+![触碰安全密钥](../../docs/images/armbian-install-touch.png)
+
+最后，安装器显示恢复密钥：8 组 5 位数字。把它写下来。
+
+![恢复密钥](../../docs/images/armbian-install-recovery.png)
+
+然后安装器提议把恢复密钥文件写入 FAT 或 exFAT 的 U 盘。启动时，这个 U 盘不需要安全密钥就能解锁 root。保管好 U 盘。选择 **Cancel** 跳过。
+
+![把恢复密钥文件写入 U 盘](../../docs/images/armbian-install-recovery-usb.png)
+
+在命令行上，插上密钥并加 `--security-key`。安装过程会要求触碰两次。然后它打印一个恢复密钥：没有安全密钥时，恢复密钥就能解锁 root。用 `--autounlock` 时，只有安全密钥与恢复密钥能解锁 root。用口令时，口令也仍然有效。
+
+    sudo armbian-install --target /dev/nvme0n1 --boot uefi --fs ext4 --encrypt --autounlock --security-key --yes
+
+`--recovery-key-file FILE` 把恢复密钥写到 `FILE` 而不是屏幕。
+
+要之后给加密系统添加安全密钥，运行 `sudo armbian-security-key enroll-disk`。它也会打印一个恢复密钥。加密镜像与镜像的所有副本共享它的 LUKS 卷密钥。这样安全密钥就起不到额外的保护作用：先用 `armbian-config` 里的 **LUKS re-key** 更新卷密钥。自向导或自 `armbian-install` 的安装会生成新的卷密钥。
+
+### 丢失的安全密钥、恢复密钥或恢复 U 盘
+
+丢失的密钥或 U 盘仍能解锁磁盘。要吊销它。下面的命令中，`/dev/sdX2` 是 root 的 LUKS 分区。
+
+* **恢复 U 盘**：写一个新的 U 盘。新 U 盘会吊销旧的。命令会询问恢复密钥。
+
+        sudo armbian-install --api recovery-usb --luks /dev/sdX2 --usb /dev/sdY1
+
+* **恢复密钥**：触碰安全密钥。命令打印一个新的恢复密钥，并移除旧密钥的槽位。
+
+        sudo systemd-cryptenroll --unlock-fido2-device=auto --recovery-key --wipe-slot=recovery /dev/sdX2
+
+    在关闭输出之前写下新的恢复密钥。它含字母，不是数字。安装器与 `armbian-security-key enroll-disk` 会标记数字恢复密钥的槽位，所以命令也会把它移除。
+
+    检查结果。列表显示一个 `recovery` 槽，即新的那个：
+
+        sudo systemd-cryptenroll /dev/sdX2
+
+    如果你留有旧恢复密钥的副本，也检查它是否失败：
+
+        sudo cryptsetup open --test-passphrase /dev/sdX2
+
+* **安全密钥**：
+
+    1. 先检查恢复密钥。在提示处输入它。没有消息就说明它能用。
+
+            sudo cryptsetup open --test-passphrase /dev/sdX2
+
+    2. 移除磁盘上的安全密钥。命令会移除全部安全密钥，且不询问密钥。
+
+            sudo systemd-cryptenroll --wipe-slot=fido2 /dev/sdX2
+
+    3. 插上新密钥并登记它。命令会询问恢复密钥。它生成一个新的恢复密钥并吊销旧的。在关闭输出之前写下新的恢复密钥。
+
+            sudo armbian-security-key enroll-disk
+
+        检查第 1 步的旧恢复密钥确实失败。在提示处输入它。报错就说明它不再能解锁磁盘。
+
+            sudo cryptsetup open --test-passphrase -v /dev/sdX2
+
+        如果它仍能解锁，输出会点名它的槽位，例如 `Key slot 1 unlocked`。只移除这个槽位。这里不要用 `--wipe-slot=recovery`：那也会移除新的恢复密钥。
+
+            sudo systemd-cryptenroll --wipe-slot=1 /dev/sdX2
+
+    4. 移除每个用户的触碰登录。然后登记新密钥。
+
+            sudo armbian-security-key remove-login jane
+            sudo armbian-security-key enroll-login jane
+
+    5. 从 `~/.ssh/authorized_keys` 与 GitHub 移除丢失密钥的 SSH 密钥。
 
 ## 与 Windows 双启动
 

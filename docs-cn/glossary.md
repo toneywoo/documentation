@@ -88,6 +88,9 @@
 | distro-boot / ramdisk | 保留英文 | |
 | runner (CI) | 保留英文 | GitHub Actions/CI 语境 |
 | envelope budgeting | 信封预算法 | |
+| security key | 安全密钥 | FIDO2/YubiKey 语境 |
+| recovery key | 恢复密钥 | 8 组 5 位数字 |
+| passphrase | 口令 | LUKS 解锁语境 |
 | pastebin | 粘贴板 | |
 | sinkhole | （DNS）黑洞 | |
 | self-hosted | 自托管 | |
