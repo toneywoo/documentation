@@ -1,7 +1,7 @@
 # Armbian 文档中文译本：索引与约定
 
 本目录（`docs-cn/`）是 `armbian/documentation`（docs.armbian.com 站点源码）的中文翻译镜像，供中文读者快速上手与查阅。
-译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `6195421a`（跟踪 armbian/documentation，2026-12-14 随上游 main 同步；首批译文基线为 `065b01c5`，2026-12-13）。
+译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `ea700ac`（跟踪 armbian/documentation，2026-12-15 随上游 main 同步；此前 `6195421a`，2026-12-14；首批译文基线为 `065b01c5`，2026-12-13）。
 
 ## 组织约定
 
@@ -48,6 +48,8 @@
 - Armbian 特有的页面结构（标题 → 用途 → 步骤 → 参见）保持与原文一致，锚点改写后需全树校验。
 
 ## 同步记录
+
+- 2026-12-15：`6195421a` → `ea700ac`（4 个提交，均为 CI 自动生成页的数字刷新）。status/build-machinery.md——在线 runner 数 216 → 280；status/download-images.md——镜像资产 2256 → 2248、生成时间戳 2026-12-07 → 2026-12-15、Download 通道 977 → 969 与发布线 26.11.5 → 26.11.7、非标准板子 2 → 1（移除 orangepi-cm5）、新增"无视频输出的板子却有桌面镜像"一节（radxa-e20c）；status/package-repository.md——生成时间戳 2026-12-13 → 2026-12-14、五个 Suites 的更新日期 Sun, 13 Dec → Mon, 14 Dec 2026。对应三篇译文已更新并改头注。
 
 - 2026-12-14：`065b01c5` → `6195421a`（2 个提交，均为 CI 自动生成页的数字刷新）。status/build-machinery.md——在线 runner 数 286 → 216；status/package-repository.md——生成时间戳 2026-12-12 21:16 → 2026-12-13 20:37 UTC、五个 Suites 的更新日期 Fri, 11 Dec → Sun, 13 Dec 2026。对应两篇译文已更新并改头注。
 
