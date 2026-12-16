@@ -4,7 +4,7 @@ seo_title: "Armbian 构建机器：构建服务器集群"
 description: "Armbian 的构建机器——编译 Armbian 的构建服务器：来自 NetBox 的 CPU 线程容量、内存与位置，以及每台服务器承载的 GitHub runner 进程数。"
 ---
 
-> 译自 [docs/status/build-machinery.md](../../docs/status/build-machinery.md)｜基线 commit `ea700ac`（2026-12-15 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/status/build-machinery.md](../../docs/status/build-machinery.md)｜基线 commit `b2a2a90`（2026-12-16 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 构建机器
 
@@ -17,7 +17,7 @@ description: "Armbian 的构建机器——编译 Armbian 的构建服务器：�
 <!-- build-machinery:start -->
 ## 构建服务器
 
-**19** 台服务器 · **790** 线程 · **2435** GB 内存 · **340** 个 runner（**280** 在线）。
+**19** 台服务器 · **790** 线程 · **2435** GB 内存 · **340** 个 runner（**279** 在线）。
 
 | 服务器 | 位置 | 线程 | 内存 | Runners | 状态 |
 |:-------|:---------|--------:|----:|--------:|:------:|
