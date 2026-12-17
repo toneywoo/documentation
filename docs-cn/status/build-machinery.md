@@ -4,7 +4,7 @@ seo_title: "Armbian 构建机器：构建服务器集群"
 description: "Armbian 的构建机器——编译 Armbian 的构建服务器：来自 NetBox 的 CPU 线程容量、内存与位置，以及每台服务器承载的 GitHub runner 进程数。"
 ---
 
-> 译自 [docs/status/build-machinery.md](../../docs/status/build-machinery.md)｜基线 commit `b2a2a90`（2026-12-16 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/status/build-machinery.md](../../docs/status/build-machinery.md)｜基线 commit `778e54e8`（2026-12-17 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 构建机器
 
@@ -17,7 +17,7 @@ description: "Armbian 的构建机器——编译 Armbian 的构建服务器：�
 <!-- build-machinery:start -->
 ## 构建服务器
 
-**19** 台服务器 · **790** 线程 · **2435** GB 内存 · **340** 个 runner（**279** 在线）。
+**20** 台服务器 · **802** 线程 · **2497** GB 内存 · **356** 个 runner（**310** 在线）。
 
 | 服务器 | 位置 | 线程 | 内存 | Runners | 状态 |
 |:-------|:---------|--------:|----:|--------:|:------:|
@@ -36,6 +36,7 @@ description: "Armbian 的构建机器——编译 Armbian 的构建服务器：�
 | `oregon-1` | University of Oregon | 16 | 32 GB | 7 | active |
 | `oregon-2` | University of Oregon | 16 | 32 GB | 7 | active |
 | `stmir` | Armbian St. Petersburg | 16 | 94 GB | 12 | active |
+| `minisforum-big` | Imola | 12 | 62 GB | 16 | active |
 | `vps3000-1` | Netcup Germany | 12 | 24 GB | 8 | active |
 | `repoassembly` | Netcup Germany | 10 | 16 GB | 26 | active |
 | `werner-trixie` | Hetzner Nuremberg | 8 | 31 GB | 4 | active |
