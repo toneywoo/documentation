@@ -1,7 +1,7 @@
 # Armbian 文档中文译本：索引与约定
 
 本目录（`docs-cn/`）是 `armbian/documentation`（docs.armbian.com 站点源码）的中文翻译镜像，供中文读者快速上手与查阅。
-译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `778e54e8`（跟踪 armbian/documentation，2026-12-17 随上游 main 同步；此前 `b2a2a90`，2026-12-16，`67bfae71`，2026-12-16，`ea700ac`，2026-12-15；首批译文基线为 `065b01c5`，2026-12-13）。
+译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `f7f0fc71`（跟踪 armbian/documentation，2026-12-18 随上游 main 同步；此前 `778e54e8`，2026-12-17，`b2a2a90`，2026-12-16，`67bfae71`，2026-12-16，`ea700ac`，2026-12-15；首批译文基线为 `065b01c5`，2026-12-13）。
 
 ## 组织约定
 
@@ -48,6 +48,8 @@
 - Armbian 特有的页面结构（标题 → 用途 → 步骤 → 参见）保持与原文一致，锚点改写后需全树校验。
 
 ## 同步记录
+
+- 2026-12-18：`778e54e8` → `f7f0fc71`（1 个提交，status CI 快照自动再生成）。build-machinery.md——在线 runner 数 310 → 231（服务器台数、线程、内存与 runner 总数不变）。对应译文已更新并改头注。
 
 - 2026-12-17：`b2a2a90` → `778e54e8`（3 个提交，均为 status CI 快照自动再生成）。两篇变动并重译、改头注：build-machinery.md——服务器 19 → 20 台、线程 790 → 802、内存 2435 → 2497 GB、runner 340 → 356（在线 279 → 310），表格新增 minisforum-big 行（Imola、12 线程、62 GB、16 runner、active）；package-repository.md——生成时间 2026-12-16 01:44 → 2026-12-17 12:04 UTC、五个 Suites 的更新日期 Tue, 15 Dec → Wed, 16 Dec 2026（软件包数与 Armbian 版本不变）。
 
