@@ -1,7 +1,7 @@
 # Armbian 文档中文译本：索引与约定
 
 本目录（`docs-cn/`）是 `armbian/documentation`（docs.armbian.com 站点源码）的中文翻译镜像，供中文读者快速上手与查阅。
-译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `f7f0fc71`（跟踪 armbian/documentation，2026-12-18 随上游 main 同步；此前 `778e54e8`，2026-12-17，`b2a2a90`，2026-12-16，`67bfae71`，2026-12-16，`ea700ac`，2026-12-15；首批译文基线为 `065b01c5`，2026-12-13）。
+译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `3f185bc1`（跟踪 armbian/documentation，2026-12-19 随上游 main 同步；此前 `f7f0fc71`，2026-12-18，`778e54e8`，2026-12-17，`b2a2a90`，2026-12-16，`67bfae71`，2026-12-16，`ea700ac`，2026-12-15；首批译文基线为 `065b01c5`，2026-12-13）。
 
 ## 组织约定
 
@@ -48,6 +48,8 @@
 - Armbian 特有的页面结构（标题 → 用途 → 步骤 → 参见）保持与原文一致，锚点改写后需全树校验。
 
 ## 同步记录
+
+- 2026-12-19：`f7f0fc71` → `3f185bc1`（2 个提交，均为 status CI 快照自动再生成）。build-machinery.md——在线 runner 数 231 → 296（服务器台数、线程、内存与 runner 总数不变）；package-repository.md——生成时间 2026-12-17 12:04 → 2026-12-18 11:45 UTC（各 Suites 软件包数与日期不变）。对应两篇译文已更新并改头注。
 
 - 2026-12-18：`778e54e8` → `f7f0fc71`（1 个提交，status CI 快照自动再生成）。build-machinery.md——在线 runner 数 310 → 231（服务器台数、线程、内存与 runner 总数不变）。对应译文已更新并改头注。
 
