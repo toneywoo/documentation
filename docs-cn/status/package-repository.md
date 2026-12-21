@@ -4,7 +4,7 @@ seo_title: "Armbian apt 仓库状态：软件包与内核版本"
 description: "apt.armbian.com 的实时状态——各 suite 的软件包与内核版本、哪些内核家族落后于当前发布版本，以及 linux-headers 缺失或不匹配之处。"
 ---
 
-> 译自 [docs/status/package-repository.md](../../docs/status/package-repository.md)｜基线 commit `3f185bc1`（2026-12-19 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/status/package-repository.md](../../docs/status/package-repository.md)｜基线 commit `43c580cc`（2026-12-21 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 软件包仓库
 
@@ -16,17 +16,17 @@ description: "apt.armbian.com 的实时状态——各 suite 的软件包与内�
 <!-- apt-status:start -->
 ## Armbian apt 仓库状态
 
-_生成于 2026-12-18 11:45 UTC，来源 [`https://apt.armbian.com`](https://apt.armbian.com)——组件 `main`、架构 `arm64`。_
+_生成于 2026-12-21 13:49 UTC，来源 [`https://apt.armbian.com`](https://apt.armbian.com)——组件 `main`、架构 `arm64`。_
 
 ### Suites
 
 | Suite | Codename | 更新时间 | 软件包数 | 最新 Armbian 版本 |
 |:------|:---------|:--------|--------:|----------------------:|
-| `bookworm` | bookworm | Wed, 16 Dec 2026 | 2639 | `26.11.9` |
-| `trixie` | trixie | Wed, 16 Dec 2026 | 2639 | `26.11.9` |
-| `sid` | sid | Wed, 16 Dec 2026 | 2639 | `26.11.9` |
-| `jammy` | jammy | Wed, 16 Dec 2026 | 2631 | `26.11.6` |
-| `noble` | noble | Wed, 16 Dec 2026 | 2639 | `26.11.9` |
+| `bookworm` | bookworm | Sun, 20 Dec 2026 | 2639 | `26.11.9` |
+| `trixie` | trixie | Sun, 20 Dec 2026 | 2639 | `26.11.9` |
+| `sid` | sid | Sun, 20 Dec 2026 | 2639 | `26.11.9` |
+| `jammy` | jammy | Sun, 20 Dec 2026 | 2631 | `26.11.6` |
+| `noble` | noble | Sun, 20 Dec 2026 | 2639 | `26.11.9` |
 
 ### 核心软件包版本
 

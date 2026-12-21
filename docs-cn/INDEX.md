@@ -1,7 +1,7 @@
 # Armbian 文档中文译本：索引与约定
 
 本目录（`docs-cn/`）是 `armbian/documentation`（docs.armbian.com 站点源码）的中文翻译镜像，供中文读者快速上手与查阅。
-译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `3f185bc1`（跟踪 armbian/documentation，2026-12-19 随上游 main 同步；此前 `f7f0fc71`，2026-12-18，`778e54e8`，2026-12-17，`b2a2a90`，2026-12-16，`67bfae71`，2026-12-16，`ea700ac`，2026-12-15；首批译文基线为 `065b01c5`，2026-12-13）。
+译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `43c580cc`（跟踪 armbian/documentation，2026-12-21 随上游 main 同步：status 快照四篇重译——board-tests 以脚本重建数据段（83 板子、67 通过、16 失败，五类译文行映射：表头、功耗、摘要、节标题），boards 同步 81 板核对数据（2026-12-19 17:56 UTC），build-machinery 在线 runner 296→232，package-repository 生成时间 2026-12-21 13:49 UTC 与五个套件日期 Dec 20；此前 `3f185bc1`，2026-12-19，`f7f0fc71`，2026-12-18，`778e54e8`，2026-12-17，`b2a2a90`，2026-12-16，`67bfae71`，2026-12-16，`ea700ac`，2026-12-15；首批译文基线为 `065b01c5`，2026-12-13）。
 
 ## 组织约定
 
