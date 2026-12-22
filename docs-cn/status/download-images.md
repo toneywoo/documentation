@@ -4,7 +4,7 @@ seo_title: "Armbian 下载镜像：覆盖范围与异常"
 description: "dl.armbian.com 上为每块板子发布的 Armbian 镜像，以及异常：过时的板子、下载源上的非标准板子、缺少镜像的受支持板子。"
 ---
 
-> 译自 [docs/status/download-images.md](../../docs/status/download-images.md)｜基线 commit `ea700ac`（2026-12-15 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/status/download-images.md](../../docs/status/download-images.md)｜基线 commit `d7c0579f`（2026-12-22 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 下载镜像
 
@@ -15,18 +15,19 @@ description: "dl.armbian.com 上为每块板子发布的 Armbian 镜像，以及
 
 ## 下载镜像报告
 
-_来源：`https://github.armbian.com/armbian-images.json`——437 块板子共 2248 个镜像资产，生成于 2026-12-15 03:37 UTC。_
+_来源：`https://github.armbian.com/armbian-images.json`——437 块板子共 2607 个镜像资产，生成于 2026-12-21 16:52 UTC。_
 
 ## 概览
 
 | channel | 镜像数 | 板子数 | 版本 |
 | --- | --- | --- | --- |
-| Download（dl.armbian.com，按板子发布） | 969 | 184 | 4 个版本（…26.11.7） |
+| Download（dl.armbian.com，按板子发布） | 972 | 184 | 5 个版本（…26.11.9） |
 | Community nightly | 952 | 254 | 26.11.0-trunk.137, 26.11.0-trunk.138 |
-| Appliance 镜像（kali/omv/homeassistant） | 319 | 120 | 26.11.2 |
-| （孤儿——无仓库） | 8 | 2 | 26.8.14 |
+| CI nightly | 405 | 181 | 26.11.0-trunk.176 |
+| Appliance 镜像（kali/omv/homeassistant） | 277 | 147 | 26.11.8 |
+| （孤儿——无仓库） | 1 | 1 | 26.11.10 |
 
-当前下载发布线：**26.11.7/26.11.3**。
+当前下载发布线：**26.11.9/26.11.7/26.11.3**。
 
 ## 非标准板子
 
@@ -34,7 +35,15 @@ _`dl.armbian.com`（主要的按板子下载源）上有镜像的 `csc`/`wip`/`t
 
 | 板子 | 支持状态 | 最新版本 | 名称 |
 | --- | --- | --- | --- |
-| ztl-a568 | `wip` | 26.11.3 | A568 |
+| ztl-a568 | `csc` | 26.11.3 | A568 |
+
+## 缺少下载镜像的板子
+
+_`dl.armbian.com` 上缺席的 `conf`（标准支持）板子共 **1** 块——只有 nightly/appliance，或者哪里都没有。_
+
+| 板子 | 名称 | 存在于 |
+| --- | --- | --- |
+| bananapim1plus | Banana Pi M1+ | CI, Community |
 
 ## 无视频输出的板子却有桌面镜像
 

@@ -1,7 +1,7 @@
 # Armbian 文档中文译本：索引与约定
 
 本目录（`docs-cn/`）是 `armbian/documentation`（docs.armbian.com 站点源码）的中文翻译镜像，供中文读者快速上手与查阅。
-译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `43c580cc`（跟踪 armbian/documentation，2026-12-21 随上游 main 同步：status 快照四篇重译——board-tests 以脚本重建数据段（83 板子、67 通过、16 失败，五类译文行映射：表头、功耗、摘要、节标题），boards 同步 81 板核对数据（2026-12-19 17:56 UTC），build-machinery 在线 runner 296→232，package-repository 生成时间 2026-12-21 13:49 UTC 与五个套件日期 Dec 20；此前 `3f185bc1`，2026-12-19，`f7f0fc71`，2026-12-18，`778e54e8`，2026-12-17，`b2a2a90`，2026-12-16，`67bfae71`，2026-12-16，`ea700ac`，2026-12-15；首批译文基线为 `065b01c5`，2026-12-13）。
+译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `d7c0579f`（跟踪 armbian/documentation，2026-12-22 随上游 main 同步：status 快照两篇重译——build-machinery 在线 runner 232→231；download-images 数据大刷新（镜像资产 2248→2607、生成时间 2026-12-15 03:37→2026-12-21 16:52 UTC、Overview 新增 CI nightly 渠道 405/181 板、Download 969→972 且 5 个版本（…26.11.9）、Appliance 319→277（26.11.8）、孤儿 8→1（26.11.10）、发布线 26.11.7/26.11.3→26.11.9/26.11.7/26.11.3、ztl-a568 支持状态 wip→csc、新增"缺少下载镜像的板子"节（bananapim1plus））。此前 `43c580cc`，2026-12-21 随上游 main 同步：status 快照四篇重译——board-tests 以脚本重建数据段（83 板子、67 通过、16 失败，五类译文行映射：表头、功耗、摘要、节标题），boards 同步 81 板核对数据（2026-12-19 17:56 UTC），build-machinery 在线 runner 296→232，package-repository 生成时间 2026-12-21 13:49 UTC 与五个套件日期 Dec 20；此前 `3f185bc1`，2026-12-19，`f7f0fc71`，2026-12-18，`778e54e8`，2026-12-17，`b2a2a90`，2026-12-16，`67bfae71`，2026-12-16，`ea700ac`，2026-12-15；首批译文基线为 `065b01c5`，2026-12-13）。
 
 ## 组织约定
 
@@ -48,6 +48,8 @@
 - Armbian 特有的页面结构（标题 → 用途 → 步骤 → 参见）保持与原文一致，锚点改写后需全树校验。
 
 ## 同步记录
+
+- 2026-12-22：`43c580cc` → `d7c0579f`（2 个提交，均为 status CI 快照自动再生成）。build-machinery.md——在线 runner 数 232 → 231（服务器台数、线程、内存与 runner 总数不变）；download-images.md——镜像资产 2248 → 2607、生成时间戳 2026-12-15 03:37 → 2026-12-21 16:52 UTC、Overview 表新增 CI nightly 渠道行（405/181/26.11.0-trunk.176）、Download 行 969→972 且版本数 4→5（…26.11.9）、Appliance 行 319→277（板子 120→147、26.11.2→26.11.8）、孤儿行 8→1（2→1 板、26.8.14→26.11.10）、当前下载发布线改为 26.11.9/26.11.7/26.11.3、非标准板子表 ztl-a568 支持状态 wip→csc、新增"缺少下载镜像的板子"一节（bananapim1plus，存在于 CI 与 Community 渠道）。对应两篇译文已更新并改头注。
 
 - 2026-12-19：`f7f0fc71` → `3f185bc1`（2 个提交，均为 status CI 快照自动再生成）。build-machinery.md——在线 runner 数 231 → 296（服务器台数、线程、内存与 runner 总数不变）；package-repository.md——生成时间 2026-12-17 12:04 → 2026-12-18 11:45 UTC（各 Suites 软件包数与日期不变）。对应两篇译文已更新并改头注。
 
