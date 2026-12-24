@@ -1,7 +1,7 @@
 # Armbian 文档中文译本：索引与约定
 
 本目录（`docs-cn/`）是 `armbian/documentation`（docs.armbian.com 站点源码）的中文翻译镜像，供中文读者快速上手与查阅。
-译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `d7c0579f`（跟踪 armbian/documentation，2026-12-22 随上游 main 同步：status 快照两篇重译——build-machinery 在线 runner 232→231；download-images 数据大刷新（镜像资产 2248→2607、生成时间 2026-12-15 03:37→2026-12-21 16:52 UTC、Overview 新增 CI nightly 渠道 405/181 板、Download 969→972 且 5 个版本（…26.11.9）、Appliance 319→277（26.11.8）、孤儿 8→1（26.11.10）、发布线 26.11.7/26.11.3→26.11.9/26.11.7/26.11.3、ztl-a568 支持状态 wip→csc、新增"缺少下载镜像的板子"节（bananapim1plus））。此前 `43c580cc`，2026-12-21 随上游 main 同步：status 快照四篇重译——board-tests 以脚本重建数据段（83 板子、67 通过、16 失败，五类译文行映射：表头、功耗、摘要、节标题），boards 同步 81 板核对数据（2026-12-19 17:56 UTC），build-machinery 在线 runner 296→232，package-repository 生成时间 2026-12-21 13:49 UTC 与五个套件日期 Dec 20；此前 `3f185bc1`，2026-12-19，`f7f0fc71`，2026-12-18，`778e54e8`，2026-12-17，`b2a2a90`，2026-12-16，`67bfae71`，2026-12-16，`ea700ac`，2026-12-15；首批译文基线为 `065b01c5`，2026-12-13）。
+译文基线：fork `toneywoo/documentation` 分支 `cn`，上游基线 commit `e0badc7f`（跟踪 armbian/documentation，2026-12-24 随上游 main 同步：status 快照三篇重译——board-tests 84 板/68 通过/16 失败并新增 Dragon Q8B 01 节；boards 83 板核对数据（2026-12-24 14:27 UTC），运行表 5 进 2 改 4 出、故障表 4 进 3 出；package-repository 数据全刷（生成时间 2026-12-24 12:57 UTC、发布线 26.11.9→26.11.10、Suites 包数 2639→2643 且日期 Dec 20→Dec 22）。此前 `d7c0579f`，2026-12-22 随上游 main 同步：status 快照两篇重译——build-machinery 在线 runner 232→231；download-images 数据大刷新（镜像资产 2248→2607、生成时间 2026-12-15 03:37→2026-12-21 16:52 UTC、Overview 新增 CI nightly 渠道 405/181 板、Download 969→972 且 5 个版本（…26.11.9）、Appliance 319→277（26.11.8）、孤儿 8→1（26.11.10）、发布线 26.11.7/26.11.3→26.11.9/26.11.7/26.11.3、ztl-a568 支持状态 wip→csc、新增"缺少下载镜像的板子"节（bananapim1plus））。此前 `43c580cc`，2026-12-21 随上游 main 同步：status 快照四篇重译——board-tests 以脚本重建数据段（83 板子、67 通过、16 失败，五类译文行映射：表头、功耗、摘要、节标题），boards 同步 81 板核对数据（2026-12-19 17:56 UTC），build-machinery 在线 runner 296→232，package-repository 生成时间 2026-12-21 13:49 UTC 与五个套件日期 Dec 20；此前 `3f185bc1`，2026-12-19，`f7f0fc71`，2026-12-18，`778e54e8`，2026-12-17，`b2a2a90`，2026-12-16，`67bfae71`，2026-12-16，`ea700ac`，2026-12-15；首批译文基线为 `065b01c5`，2026-12-13）。
 
 ## 组织约定
 
@@ -48,6 +48,8 @@
 - Armbian 特有的页面结构（标题 → 用途 → 步骤 → 参见）保持与原文一致，锚点改写后需全树校验。
 
 ## 同步记录
+
+- 2026-12-24：`d7c0579f` → `e0badc7f`（11 个提交，均为 status CI 快照自动再生成）。对应三篇译文已重译并改头注：board-tests.md——板子 83→84、通过 67→68、失败 16 不变，通过组新增"### ✅ Dragon Q8B 01"一节（image 26.11.6、7✅/0❌/1⏭️、功耗行与 mermaid 图照译），数据行按五类译文行映射（表头、功耗、摘要、节标题）逐行与上游核对一致；boards.md——81→83 块（核对时间 2026-12-19 17:56→2026-12-24 14:27 UTC），运行表新增 5 行（Banana Pi R4、Dragon Q8B、Rock 4D、VIM1S、VIM3）、修改 2 行（Edge2 链路 Wi-Fi 5→100 MbE 交换机换 Aruba 2540 (44)、NanoPi Neo 3 链路 1 GbE→100 MbE）、移出 4 行，故障表新增 4 行（Cubieboard 4、NanoPi R76S、OrangePi 3 LTS、ROCK 2F）、移出 3 行（Banana Pi R4、VIM1S、VIM3 移入运行表），83 数据行与上游逐行一致；package-repository.md——生成时间 2026-12-21 13:49→2026-12-24 12:57 UTC、五个 Suites 包数 2639→2643（jammy 保持 2631）且日期 Sun, 20 Dec→Tue, 22 Dec 2026、armbian-plymouth-theme 26.11.9→26.11.10、当前发布线与"#### 落后于"标题 26.11.9→26.11.10，52 数据行按上游逐字替换。
 
 - 2026-12-22：`43c580cc` → `d7c0579f`（2 个提交，均为 status CI 快照自动再生成）。build-machinery.md——在线 runner 数 232 → 231（服务器台数、线程、内存与 runner 总数不变）；download-images.md——镜像资产 2248 → 2607、生成时间戳 2026-12-15 03:37 → 2026-12-21 16:52 UTC、Overview 表新增 CI nightly 渠道行（405/181/26.11.0-trunk.176）、Download 行 969→972 且版本数 4→5（…26.11.9）、Appliance 行 319→277（板子 120→147、26.11.2→26.11.8）、孤儿行 8→1（2→1 板、26.8.14→26.11.10）、当前下载发布线改为 26.11.9/26.11.7/26.11.3、非标准板子表 ztl-a568 支持状态 wip→csc、新增"缺少下载镜像的板子"一节（bananapim1plus，存在于 CI 与 Community 渠道）。对应两篇译文已更新并改头注。
 
