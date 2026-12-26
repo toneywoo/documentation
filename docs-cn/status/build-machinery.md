@@ -4,7 +4,7 @@ seo_title: "Armbian 构建机器：构建服务器集群"
 description: "Armbian 的构建机器——编译 Armbian 的构建服务器：来自 NetBox 的 CPU 线程容量、内存与位置，以及每台服务器承载的 GitHub runner 进程数。"
 ---
 
-> 译自 [docs/status/build-machinery.md](../../docs/status/build-machinery.md)｜基线 commit `d7c0579f`（2026-12-22 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/status/build-machinery.md](../../docs/status/build-machinery.md)｜基线 commit `7cb0c8ff`（2026-12-26 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 构建机器
 
@@ -17,14 +17,14 @@ description: "Armbian 的构建机器——编译 Armbian 的构建服务器：�
 <!-- build-machinery:start -->
 ## 构建服务器
 
-**20** 台服务器 · **802** 线程 · **2497** GB 内存 · **356** 个 runner（**231** 在线）。
+**20** 台服务器 · **802** 线程 · **2497** GB 内存 · **355** 个 runner（**225** 在线）。
 
 | 服务器 | 位置 | 线程 | 内存 | Runners | 状态 |
 |:-------|:---------|--------:|----:|--------:|:------:|
 | `insa-trixie` | Hetzner Nuremberg | 176 | 384 GB | 39 | active |
 | `ampere-1` | Armbian Datacenter | 128 | 512 GB | 64 | active |
 | `kspace` | Armbian Estonia | 128 | 256 GB | 32 | active |
-| `stpete` | Armbian St. Petersburg | 80 | 377 GB | 40 | active |
+| `stpete` | Armbian St. Petersburg | 80 | 377 GB | 39 | active |
 | `github` | GitHub | 40 | 137 GB | 20 | active |
 | `rack-ryzen` | Armbian Datacenter | 32 | 125 GB | 15 | active |
 | `xogium` | Armbian France | 32 | 125 GB | 12 | active |

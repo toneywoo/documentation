@@ -4,7 +4,7 @@ description: "用 armbian-config 工具在 Armbian 单板计算机上安装、�
 comments: true
 ---
 
-> 译自 [docs/config/desktops.md](../../docs/config/desktops.md)｜基线 commit `065b01c5`｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/config/desktops.md](../../docs/config/desktops.md)｜基线 commit `7cb0c8ff`（2026-12-26 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 桌面
 
@@ -13,6 +13,8 @@ comments: true
 
 
 <!--- header START from tools/include/markdown/Desktops-header.md --->
+> *线条干净、默认合理、毫无多余累赘——一个不碍事的桌面。*
+
 Armbian 的桌面安装使用来自 Debian 与 Ubuntu 仓库的上游元软件包（meta-package），因此与发行版无关，也不依赖预构建的 Armbian 桌面软件包。
 
 **分档安装**

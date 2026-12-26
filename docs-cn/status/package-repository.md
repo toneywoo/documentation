@@ -4,7 +4,7 @@ seo_title: "Armbian apt 仓库状态：软件包与内核版本"
 description: "apt.armbian.com 的实时状态——各 suite 的软件包与内核版本、哪些内核家族落后于当前发布版本，以及 linux-headers 缺失或不匹配之处。"
 ---
 
-> 译自 [docs/status/package-repository.md](../../docs/status/package-repository.md)｜基线 commit `e0badc7f`（2026-12-24 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/status/package-repository.md](../../docs/status/package-repository.md)｜基线 commit `7cb0c8ff`（2026-12-26 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 软件包仓库
 
@@ -16,7 +16,7 @@ description: "apt.armbian.com 的实时状态——各 suite 的软件包与内�
 <!-- apt-status:start -->
 ## Armbian apt 仓库状态
 
-_生成于 2026-12-24 12:57 UTC，来源 [`https://apt.armbian.com`](https://apt.armbian.com)——组件 `main`、架构 `arm64`。_
+_生成于 2026-12-25 12:49 UTC，来源 [`https://apt.armbian.com`](https://apt.armbian.com)——组件 `main`、架构 `arm64`。_
 
 ### Suites
 
