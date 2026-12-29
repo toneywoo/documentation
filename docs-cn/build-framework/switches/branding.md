@@ -3,7 +3,7 @@ seo_title: "Armbian 镜像品牌/厂商构建开关"
 description: "为 Armbian 镜像换牌：VENDOR、VENDORURL、VENDORLOGO、MAINTAINER 及相关开关，写入 /etc/os-release、/etc/issue、登录 MOTD 与 .deb 软件包元数据。"
 ---
 
-> 译自 [docs/build-framework/switches/branding.md](../../../docs/build-framework/switches/branding.md)｜基线 commit `065b01c5`｜2026-12-13 译｜[索引与约定](../../INDEX.md)
+> 译自 [docs/build-framework/switches/branding.md](../../../docs/build-framework/switches/branding.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../../INDEX.md)
 
 # 品牌
 
@@ -102,8 +102,8 @@ Bug 报告 URL——os-release 的 `BUG_REPORT_URL`。
 `string` · 默认：`yes`
 
 构建并安装 Plymouth 图形启动画面（`armbian-plymouth-theme` 软件包）。设
-`no` 可跳过它，用于纯文本启动或更小的镜像。当板子没有视频输出
-（`HAS_VIDEO_OUTPUT=no`）时强制为 `no`。自定义 logo 见
+`no` 可跳过它，用于纯文本启动或更小的镜像。当板子没有桌面支持
+（`DESKTOP_SUPPORT=no`）时强制为 `no`。自定义 logo 见
 [启动画面（Plymouth）](#启动画面plymouth)。
 
 ## 一次完整换牌

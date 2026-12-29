@@ -3,7 +3,7 @@ seo_title: "Armbian 板卡配置变量"
 description: "Armbian 板卡 .conf 文件中每个变量的参考：BOARD_NAME、BOARD_VENDOR、BOARDFAMILY、BOOTCONFIG、KERNEL_TARGET、内核模块、分区、控制台等。"
 ---
 
-> 译自 [docs/build-framework/board-configuration.md](../../docs/build-framework/board-configuration.md)｜基线 commit `065b01c5`｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/build-framework/board-configuration.md](../../docs/build-framework/board-configuration.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 板卡配置
 
@@ -91,13 +91,13 @@ CI 会告警；无人维护（`.csc`）的板子此项留空。
 
 #### BOOT_LOGO
 
-`string` · 默认：未设置
+`string` · 默认：`desktop`
 
-是否在引导器阶段显示 Armbian 启动画面。
+是否显示 Plymouth 启动 logo。仅在需要偏离默认值时才设置它。
 
-- `yes`：始终显示 Armbian 启动 logo
-- `desktop`：仅在 `BUILD_DESKTOP=yes` 时显示
-- 未设置（默认）：不显示启动 logo
+- `desktop`（默认）：在桌面镜像上显示 logo
+- `yes`：在标准 CLI 镜像上也显示 logo。最小镜像没有 Plymouth，除非 `PLYMOUTH=yes`。
+- `no`：从不显示 logo
 
 #### BOOT_FDT_FILE
 
@@ -247,15 +247,20 @@ U-Boot）。追加 `:bandwidth` 可让控制台以非默认波特率运行。未
 - `both`：串口和显示器
 - 未设置（默认）：沿用家族默认值
 
-#### HAS_VIDEO_OUTPUT
+#### DESKTOP_SUPPORT
 
 `boolean`
 
-- `yes`（默认）：板子有视频输出；启用视频相关配置
-- `no`：无视频输出；拒绝桌面构建（`BUILD_DESKTOP` 被强制关闭）
+- `yes`（默认）：板子获得桌面与 CLI 镜像
+- `no`：板子只获得 CLI 镜像
 
-声明板子能否驱动显示器（用于启动画面、桌面及其他花哨功能）。对无头板子
-设 `no` 会禁用视频栈，并阻止为它构建桌面镜像。
+在没有显示器或没有可用桌面的板子上设 `no`。它有三个效果：
+
+- 构建列表会跳过该板子的桌面目标。要在板子文件里设置，而不是家族文件：构建列表清单只读板子文件。
+- 为该板子做的桌面构建会报错停止。
+- Plymouth 关闭。
+
+`HAS_VIDEO_OUTPUT` 已移除。板子设置它时，构建会报错停止。框架在家族文件里忽略它。
 
 #### POWER_MANAGEMENT_FEATURES
 
@@ -333,15 +338,6 @@ CPU 频率调速器（governor），例如 `ondemand`、`schedutil` 或 `perform
 `空格分隔的软件包列表`
 
 要从该板子的镜像中移除的软件包。
-
-#### FULL_DESKTOP
-
-`boolean`
-
-- `yes`：安装完整的桌面应用栈（office、Thunderbird 等）
-- `no`：只安装最小桌面
-
-该板子的桌面镜像是携带完整应用栈，还是更精简的选择。
 
 #### DESKTOP_AUTOLOGIN
 

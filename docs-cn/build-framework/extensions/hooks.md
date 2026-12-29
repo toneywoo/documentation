@@ -3,7 +3,7 @@ seo_title: "Armbian 构建扩展钩子参考"
 description: "Armbian 构建框架每个扩展钩子点位的参考，如 custom_kernel_config、post_family_config 与 run_after_build，用于定制 ARM 镜像构建。"
 ---
 
-> 译自 [docs/build-framework/extensions/hooks.md](../../../docs/build-framework/extensions/hooks.md)｜基线 commit `065b01c5`｜2026-12-13 译｜[索引与约定](../../INDEX.md)
+> 译自 [docs/build-framework/extensions/hooks.md](../../../docs/build-framework/extensions/hooks.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../../INDEX.md)
 
 # 扩展钩子
 
@@ -59,7 +59,7 @@ description: "Armbian 构建框架每个扩展钩子点位的参考，如 custom
 
 当 rootfs 是 btrfs 时调用，就在 `@` 子卷创建之后，因此扩展可以添加其他
 独立的 btrfs 子卷（同时创建它们的挂载点与 fstab 条目）。示例：
-```
+```bash
 run_host_command_logged btrfs subvolume create $MOUNT/@home
 run_host_command_logged btrfs subvolume create $MOUNT/@var
 run_host_command_logged btrfs subvolume create $MOUNT/@var_log
@@ -72,7 +72,7 @@ run_host_command_logged btrfs subvolume create $MOUNT/@srv
 
 在 `btrfs_root_add_subvolumes` 之后调用，用于挂载额外的子卷并写出它们的
 `/etc/fstab` 条目。示例：
-```
+```bash
 run_host_command_logged mkdir -p $MOUNT/home
 run_host_command_logged mount -odefaults${mountopts[$ROOTFS_TYPE]},subvol=@home $rootdevice $MOUNT/home
 echo "$rootfs /home btrfs defaults${mountopts[$ROOTFS_TYPE]},subvol=@home 0 2" >> $SDCARD/etc/fstab

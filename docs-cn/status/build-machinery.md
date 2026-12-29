@@ -4,7 +4,7 @@ seo_title: "Armbian 构建机器：构建服务器集群"
 description: "Armbian 的构建机器——编译 Armbian 的构建服务器：来自 NetBox 的 CPU 线程容量、内存与位置，以及每台服务器承载的 GitHub runner 进程数。"
 ---
 
-> 译自 [docs/status/build-machinery.md](../../docs/status/build-machinery.md)｜基线 commit `7cb0c8ff`（2026-12-26 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/status/build-machinery.md](../../docs/status/build-machinery.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 构建机器
 
@@ -17,7 +17,7 @@ description: "Armbian 的构建机器——编译 Armbian 的构建服务器：�
 <!-- build-machinery:start -->
 ## 构建服务器
 
-**20** 台服务器 · **802** 线程 · **2497** GB 内存 · **355** 个 runner（**225** 在线）。
+**20** 台服务器 · **802** 线程 · **2497** GB 内存 · **359** 个 runner（**240** 在线）。
 
 | 服务器 | 位置 | 线程 | 内存 | Runners | 状态 |
 |:-------|:---------|--------:|----:|--------:|:------:|
@@ -28,7 +28,7 @@ description: "Armbian 的构建机器——编译 Armbian 的构建服务器：�
 | `github` | GitHub | 40 | 137 GB | 20 | active |
 | `rack-ryzen` | Armbian Datacenter | 32 | 125 GB | 15 | active |
 | `xogium` | Armbian France | 32 | 125 GB | 12 | active |
-| `geekom` | Armbian Datacenter | 20 | 62 GB | 4 | active |
+| `geekom` | Armbian Datacenter | 20 | 62 GB | 8 | active |
 | `vps8000-1` | Netcup Germany | 18 | 62 GB | 16 | active |
 | `vps8000-2` | Netcup Germany | 18 | 62 GB | 16 | active |
 | `cats` | Auroradev Las Vegas | 16 | 32 GB | 6 | active |

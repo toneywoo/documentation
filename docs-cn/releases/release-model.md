@@ -3,7 +3,7 @@ seo_title: "Armbian 发布模型与时间表"
 description: "Armbian 如何发布版本：每日与每周滚动构建、季度点版本（2 月/5 月/8 月/11 月）、发布分支与源码冻结流程，以及版本号规则。"
 ---
 
-> 译自 [docs/releases/release-model.md](../../docs/releases/release-model.md)｜基线 commit `065b01c5`｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/releases/release-model.md](../../docs/releases/release-model.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 发布模型
 
@@ -46,7 +46,7 @@ Armbian 按季度发布，时间在**二月、五月、八月和十一月**底�
 
 1. 创建**发布分支**并冻结其外部源码：
 
-    ```
+    ```bash
     ./compile.sh targets
     cp output/info/git_sources.json config/sources/
     ```

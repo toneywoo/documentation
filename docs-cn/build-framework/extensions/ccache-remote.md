@@ -3,7 +3,7 @@ seo_title: "Armbian ccache-remote 扩展：更快的构建"
 description: "Armbian ccache-remote 扩展：用 Redis 或 HTTP WebDAV 在多台构建宿主机之间共享远程 ccache，加速重复的内核与 U-Boot 编译。"
 ---
 
-> 译自 [docs/build-framework/extensions/ccache-remote.md](../../../docs/build-framework/extensions/ccache-remote.md)｜基线 commit `065b01c5`｜2026-12-13 译｜[索引与约定](../../INDEX.md)
+> 译自 [docs/build-framework/extensions/ccache-remote.md](../../../docs/build-framework/extensions/ccache-remote.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../../INDEX.md)
 
 # 扩展：ccache-remote
 
@@ -101,7 +101,7 @@ enable_extension "ccache-remote"
 
 ### CCACHE_REMOTE_STORAGE URL 格式
 
-```
+```text
 Redis:  redis://[[USER:]PASSWORD@]HOST[:PORT][|attribute=value...]
 HTTP:   http://HOST[:PORT]/PATH/[|attribute=value...]
 ```
@@ -115,7 +115,7 @@ HTTP:   http://HOST[:PORT]/PATH/[|attribute=value...]
 
 示例：
 
-```
+```text
 redis://192.168.1.65:6379|connect-timeout=500
 redis://default:secretpass@192.168.1.65:6379|connect-timeout=500
 http://192.168.1.65:8088/ccache/

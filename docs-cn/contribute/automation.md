@@ -3,7 +3,7 @@ seo_title: "Armbian 发布自动化与 CI 流水线"
 description: "Armbian 发布自动化与 CI：各仓库负责什么、构建列表与推荐镜像如何生成、如何运行发布构建，以及软件包如何到达 apt.armbian.com。"
 ---
 
-> 译自 [docs/contribute/automation.md](../../docs/contribute/automation.md)｜基线 commit `065b01c5`｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/contribute/automation.md](../../docs/contribute/automation.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 发布自动化
 
@@ -46,7 +46,7 @@ Armbian 的发布自动化分布在四个仓库中。搞清楚某块归哪个仓
 
 示例：
 
-```
+```text
 bananapim7/archive/Armbian_[0-9].*Bananapim7_bookworm_vendor_[0-9]*.[0-9]*.[0-9]*_minimal.img.xz
 bananapim7/archive/Armbian_[0-9].*Bananapim7_noble_vendor_[0-9]*.[0-9]*.[0-9]*_gnome-kisak_desktop.img.xz
 ```
@@ -71,7 +71,7 @@ LoongArch 是例外，只给第一个模式。
 |:--|:--|:--|
 | **快速 HDMI** | 带视频的 ARM64/x86，不在慢速列表里 | GNOME |
 | **慢速 HDMI** | 32 位 ARM，或慢速列表中的 SoC | XFCE |
-| **无头** | `BOARD_HAS_VIDEO` 为 false | 仅 CLI |
+| **无头** | 板子设置 `DESKTOP_SUPPORT="no"`（清单：`BOARD_HAS_VIDEO` 为 false） | 仅 CLI |
 | **RISC-V** | `ARCH = riscv64` | XFCE |
 | **LoongArch** | `ARCH = loongarch64` | 仅 CLI |
 
@@ -120,13 +120,13 @@ LoongArch 是例外，只给第一个模式。
 
 扩展映射格式——注意 `ENABLE_EXTENSIONS` 前的**双冒号**，解析器匹配的就是它：
 
-```
+```text
 BOARD[:branch[:branch...]]::ENABLE_EXTENSIONS="ext1,ext2"
 ```
 
 一个分支、多个分支与所有分支：
 
-```
+```text
 recomputer-rk3576-devkit:vendor::ENABLE_EXTENSIONS="seeed-extension"
 khadas-vim1s:legacy:current:edge::ENABLE_EXTENSIONS="image-output-oowow"
 khadas-edge2:::ENABLE_EXTENSIONS="image-output-oowow"

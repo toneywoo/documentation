@@ -3,7 +3,7 @@ seo_title: "Armbian：添加新的开发板或板卡家族"
 description: "如何向 Armbian 构建框架添加新的开发板或板卡家族：板卡配置字段、状态后缀、家族配置，以及一个面向 ARM SBC 的完整示例。"
 ---
 
-> 译自 [docs/build-framework/adding-a-board.md](../../docs/build-framework/adding-a-board.md)｜基线 commit `065b01c5`｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/build-framework/adding-a-board.md](../../docs/build-framework/adding-a-board.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 添加新的开发板或板卡家族
 
@@ -50,7 +50,7 @@ KERNEL_TEST_TARGET="current"       # subset built by CI / release automation
 SERIALCON="ttyAML0"                # serial console device (optionally :baud)
 ```
 
-常用的附加项包括 `HAS_VIDEO_OUTPUT`、`BOOT_LOGO`、`MODULES_BLACKLIST`、`DEFAULT_OVERLAYS`、`OVERLAY_PREFIX`、`IMAGE_PARTITION_TABLE`、`BOOTFS_TYPE`、`CPUMIN`/`CPUMAX` 以及 `PACKAGE_LIST_BOARD`。板卡文件还可以定义**钩子函数**来执行板子特定的步骤——例如 Banana Pi M5 的配置就通过 `fetch_sources_tools__…` 和 `post_uboot_custom_postprocess__…` 钩子获取 Amlogic FIP blob，并对 U-Boot 做后处理。
+常用的附加项包括 `DESKTOP_SUPPORT`、`BOOT_LOGO`、`MODULES_BLACKLIST`、`DEFAULT_OVERLAYS`、`OVERLAY_PREFIX`、`IMAGE_PARTITION_TABLE`、`BOOTFS_TYPE`、`CPUMIN`/`CPUMAX` 以及 `PACKAGE_LIST_BOARD`。板卡文件还可以定义**钩子函数**来执行板子特定的步骤——例如 Banana Pi M5 的配置就通过 `fetch_sources_tools__…` 和 `post_uboot_custom_postprocess__…` 钩子获取 Amlogic FIP blob，并对 U-Boot 做后处理。
 
 !!! tip "完整字段参考"
     每个板卡选项都在[板卡配置](board-configuration.md)中有文档。如果某个字段不清楚，就在框架里 grep 它：

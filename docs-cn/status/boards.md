@@ -4,7 +4,7 @@ seo_title: "Armbian 数据中心板卡：机群清单与状态"
 description: "Armbian 测试数据中心里的板子——哪些在运行、哪些故障——由数据中心清单自动核对生成。"
 ---
 
-> 译自 [docs/status/boards.md](../../docs/status/boards.md)｜基线 commit `7cb0c8ff`（2026-12-26 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/status/boards.md](../../docs/status/boards.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 数据中心板卡
 
@@ -15,9 +15,9 @@ Armbian [测试数据中心](../contribute/datacenter.md)里的板子。
 
 <!-- BOARDS-START -->
 
-**84** 块板子——**69** 块在运行，**15** 块故障。
+**83** 块板子——**78** 块在运行，**5** 块故障。
 
-最近核对：2026-12-26 08:41 UTC
+最近核对：2026-12-29 15:51 UTC
 
 **在运行**
 
@@ -28,6 +28,7 @@ Armbian [测试数据中心](../contribute/datacenter.md)里的板子。
 | Banana Pi M2 Ultra 01 | 10.0.50.83 | local | 1 GbE | Netgear S3300 (46) |
 | Banana Pi M2Pro 01 | 10.0.50.13 | local | 1 GbE | Netgear S3300 (47) |
 | Banana Pi M5 01 | 10.0.50.63 | local | 1 GbE | Netgear S3300 (6) |
+| Banana Pi M64 01 | 10.0.50.30 | local | 1 GbE | TP-Link SG3428X (20) |
 | Banana Pi M7 01 | 10.0.50.12 | local | 2.5 GbE | Netgear XS508M (4) |
 | Banana Pi R2 01 | 10.0.50.46 | local | 1 GbE | Netgear S3300 (27) |
 | Banana Pi R3 Mini 01 | 10.0.50.42 | local | 2.5 GbE | Netgear XS508M (5) |
@@ -37,10 +38,10 @@ Armbian [测试数据中心](../contribute/datacenter.md)里的板子。
 | BananaPi M4 01 | 10.0.50.84 | local | 100 MbE | Aruba 2540 (4) |
 | BananaPi W2 01 | 10.0.50.24 | local | 1 GbE | TP-Link SG3428X (22) |
 | Cix-ACPI 01 | 10.0.50.33 | local | 10 GbE | Netgear XS712T (6) |
-| Cubieboard 1 01 | 10.0.50.86 | local | 100 MbE | Aruba 2540 (30) |
+| Cubieboard 4 01 | 10.0.50.58 | local | 1 GbE | TP-Link SG3428X (7) |
 | Cubietruck 01 | 10.0.50.82 | local | 1 GbE | Netgear S3300 (24) |
 | Dragon Q6A 01 | 10.0.50.11 | local | 1 GbE | Netgear S3300 (9) |
-| DragonStation 01 | 10.0.50.107 | local | Wi-Fi 6 | Zyxel NWA130BE |
+| DragonStation 01 | 10.0.50.107 | local | 10 GbE | Netgear XS712T (2) |
 | Edge2 01 | 10.0.50.29 | local | 100 MbE | Aruba 2540 (44) |
 | Espressobin 01 | 10.0.50.56 | local | 1 GbE | TP-Link SG3428X (11) |
 | Helios4 01 | 10.0.50.75 | local | 1 GbE | TP-Link SG3428X (5) |
@@ -51,11 +52,13 @@ Armbian [测试数据中心](../contribute/datacenter.md)里的板子。
 | NanoPi K2 01 | 10.0.50.34 | local | 1 GbE | Netgear S3300 (7) |
 | NanoPi M4 03 | 10.0.50.71 | local | 1 GbE | Aruba 2540 (24) |
 | NanoPi M4V2 01 | 10.0.50.49 | local | 1 GbE | Aruba 2540 (10) |
+| NanoPi M5 01 | 10.0.50.60 | local | 1 GbE | TP-Link SG3428X (9) |
 | Nanopi M6 V2 01 | 10.0.50.76 | local | 1 GbE | Netgear S3300 (20) |
 | NanoPi Neo 2 Black 01 | 10.0.50.62 | local | 1 GbE | Aruba 2540 (6) |
-| NanoPi Neo 3 01 | 10.0.50.43 | local | 100 MbE | Netgear S3300 (48) |
+| NanoPi Neo 3 01 | 10.0.50.43 | local | 1 GbE | Netgear S3300 (48) |
 | NanoPi R3S LTS 01 | 10.0.50.70 | local | 1 GbE | TP-Link SG3428X (18) |
 | NanoPi R6S 01 | 10.0.50.35 | local | 2.5 GbE | Netgear XS508M (1) |
+| NanoPi R76S 01 | 10.0.50.92 | local | 2.5 GbE | TP-Link SG3428XPP-M2 (21) |
 | Odroid C2 01 | 10.0.50.22 | local | 1 GbE | Netgear S3300 (5) |
 | Odroid C4 01 | 10.0.50.26 | local | 1 GbE | TP-Link SG3428X (14) |
 | Odroid M1 01 | 10.0.50.50 | local | 1 GbE | Netgear S3300 (13) |
@@ -63,34 +66,40 @@ Armbian [测试数据中心](../contribute/datacenter.md)里的板子。
 | Orange Pi 3 01 | 10.0.50.41 | local | 1 GbE | Aruba 2540 (3) |
 | Orange Pi 4 02 | 10.0.50.77 | local | 1 GbE | Aruba 2540 (39) |
 | Orange Pi 4 LTS 01 | 10.0.50.80 | local | 1 GbE | Aruba 2540 (41) |
+| Orange Pi 5 01 | 10.0.50.89 | local | 1 GbE | Netgear S3300 (18) |
 | Orange Pi 5+ 01 | 10.0.50.55 | local | 2.5 GbE | Netgear XS508M (7) |
 | Orange Pi One+ 01 | 10.0.50.37 | local | 1 GbE | Netgear S3300 (31) |
 | Orange Pi PC + 01 | 10.0.50.38 | local | 100 MbE | Netgear S3300 (38) |
+| Orange Pi Prime 01 | 10.0.50.94 | local | 1 GbE | Aruba 2540 (35) |
 | Orange Pi Zero2 01 | 10.0.50.74 | local | 1 GbE | Netgear S3300 (45) |
 | Orange Pi+ 2E 01 | 10.0.50.66 | local | 1 GbE | Aruba 2540 (29) |
-| Quadra 01 | 10.0.50.58 | local | 100 MbE | Netgear S3300 (2) |
+| OrangePi 3 LTS 01 | 10.0.50.45 | local | 1 GbE | Netgear S3300 (32) |
+| Quadra 01 | 10.0.50.93 | local | 100 MbE | Netgear S3300 (2) |
 | R58HD 01 | 10.0.50.21 | local | 1 GbE | Aruba 2540 (38) |
 | R58S2 01 | 10.0.50.52 | local | 1 GbE | Aruba 2540 (34) |
 | Raspberry Pi 3B | 10.0.50.17 | local | 100 MbE | Netgear S3300 (8) |
 | Raspberry Pi 5B | 10.0.50.90 | local | 1 GbE | Netgear S3300 (1) |
 | Raspberry Pi Zero 2W | 10.0.20.187 | local | Wi-Fi 4 | Zyxel NWA130BE |
+| ROCK 2F 01 | 10.0.20.125 | local | — | — |
 | Rock 4D 01 | 10.0.50.85 | local | 1 GbE | Netgear S3300 (19) |
 | Rock 5B 01 | 10.0.50.53 | local | 2.5 GbE | TP-Link SG3428XPP-M2 (4) |
-| Rock 5B 02 | 10.0.50.65 | local | 2.5 GbE | TP-Link SG3428XPP-M2 (6) |
+| Rock 5B 02 | 10.0.50.15 | local | 2.5 GbE | TP-Link SG3428XPP-M2 (6) |
 | Rock 5B+ 01 | 10.0.50.27 | local | 2.5 GbE | TP-Link SG3428XPP-M2 (2) |
-| Rock 5T 01 | 10.0.50.51 | local | 2.5 GbE | TP-Link SG3428XPP-M2 (22) |
+| Rock 5T 01 | 10.0.50.72 | local | 2.5 GbE | TP-Link SG3428XPP-M2 (22) |
 | Rockpi 4C 01 | 10.0.50.79 | local | 1 GbE | Aruba 2540 (43) |
 | Rockpi E 01 | 10.0.50.67 | local | 100 MbE | TP-Link SG3428X (15) |
 | Rockpi S 01 | 10.0.50.18 | local | 100 MbE | Netgear S3300 (25) |
-| RockPro 64 01 | 10.0.50.31 | local | 1 GbE | Netgear S3300 (30) |
+| RockPro 64 01 | 10.0.50.31 | local | 100 MbE | Netgear S3300 (30) |
 | Tinker Board 01 | 10.0.50.47 | local | 1 GbE | Netgear S3300 (15) |
 | Tinker Board 2 01 | 10.0.50.88 | local | 100 MbE | Aruba 2540 (25) |
 | UEFI x86 01 | 10.0.50.40 | local | 1 GbE | Netgear S3300 (17) |
+| UNO Q 01 | 10.0.20.131 | local | Wi-Fi 5 | Zyxel NWA130BE |
 | VIM1 01 | 10.0.50.48 | local | 100 MbE | Netgear S3300 (29) |
 | VIM1S 01 | 10.0.50.69 | local | 100 MbE | Netgear S3300 (33) |
 | VIM2 01 | 10.0.50.28 | local | 1 GbE | Netgear S3300 (28) |
 | VIM3 01 | 10.0.50.39 | local | 1 GbE | Netgear S3300 (42) |
 | VIM4 01 | 10.0.50.19 | local | 1 GbE | Aruba 2540 (21) |
+| ZERO 3 01 | 10.0.20.185 | local | Wi-Fi 6 | Zyxel NWA130BE |
 | ZeroPi 01 | 10.0.50.57 | local | 1 GbE | Aruba 2540 (36) |
 
 **故障**
@@ -98,19 +107,9 @@ Armbian [测试数据中心](../contribute/datacenter.md)里的板子。
 | 板子 | IP 地址 | 启动 | 链路 | 交换机 |
 |:--|:--|:--|--:|:--|
 | Cubie A5E 01 | 10.0.50.23 | local | 1 GbE | Netgear S3300 (4) |
-| Cubieboard 4 01 | 10.0.50.72 | local | 1 GbE | TP-Link SG3428X (7) |
 | Dragon Q8B 01 | 10.0.50.32 | local | 2.5 GbE | TP-Link SG3428XPP-M2 (7) |
-| NanoPi M5 01 | 10.0.50.59 | local | 1 GbE | TP-Link SG3428X (9) |
-| Nanopi M6 01 | 10.0.50.68 | local | 1 GbE | Aruba 2540 (8) |
-| NanoPi R76S 01 | 10.0.50.45 | local | 2.5 GbE | TP-Link SG3428XPP-M2 (21) |
+| Nanopi M6 01 | 10.0.50.59 | local | 1 GbE | Aruba 2540 (8) |
 | Odroid XU4 01 | 10.0.50.20 | local | 1 GbE | Netgear S3300 (40) |
-| Orange Pi 5 01 | 10.0.50.60 | local | 1 GbE | Netgear S3300 (18) |
-| Orange Pi Lite 2 01 | 10.0.20.125 | local | Wi-Fi 5 | Flasher |
-| Orange Pi Prime 01 | 10.0.50.87 | local | 1 GbE | Aruba 2540 (35) |
-| OrangePi 3 LTS 01 | 10.0.50.30 | local | 1 GbE | Netgear S3300 (32) |
-| ROCK 2F 01 | 10.0.20.164 | local | — | — |
 | Rockpi 4B 01 | 10.0.50.73 | local | 1 GbE | Netgear S3300 (35) |
-| UNO Q 01 | 10.0.20.131 | local | Wi-Fi 5 | Zyxel NWA130BE |
-| ZERO 3 01 | 10.0.20.185 | local | Wi-Fi 6 | Zyxel NWA130BE |
 
 <!-- BOARDS-STOP -->

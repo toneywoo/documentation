@@ -3,7 +3,7 @@ seo_title: "为 armbian-config 添加软件：安装模块"
 description: "为 armbian-config 添加新软件条目：手动测试安装、clone configng、设计 JSON 菜单，并编写安装与卸载模块。"
 ---
 
-> 译自 [docs/contribute/armbian-config.md](../../docs/contribute/armbian-config.md)｜基线 commit `065b01c5`｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/contribute/armbian-config.md](../../docs/contribute/armbian-config.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 为 Armbian config 添加软件条目
 
@@ -15,7 +15,7 @@ description: "为 armbian-config 添加新软件条目：手动测试安装、cl
 
 ### Clone 仓库
 
-~~~
+~~~bash
 git clone https://github.com/armbian/configng
 ~~~
 

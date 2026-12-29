@@ -4,7 +4,7 @@ description: "用 armbian-config 在 Armbian 单板计算机上切换内核、�
 comments: true
 ---
 
-> 译自 [docs/config/kernel.md](../../docs/config/kernel.md)｜基线 commit `065b01c5`｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/config/kernel.md](../../docs/config/kernel.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 硬件
 
@@ -153,7 +153,7 @@ armbian-config --cmd DTE001
 
     备份存放在 `/boot/dtb/backup/`，命名格式为：
 
-    ```
+    ```text
     <original-name>.dtb.<YYYYMMDD_HHMMSS>.bak
     ```
 

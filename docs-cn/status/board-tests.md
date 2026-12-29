@@ -4,7 +4,7 @@ seo_title: "Armbian 已测试板卡：自动化集群测试结果"
 description: "Armbian autotests 集群产出的每块板子自动化测试结果——面向单板计算机的升级、重启、性能、DVFS 与网络检查。"
 ---
 
-> 译自 [docs/status/board-tests.md](../../docs/status/board-tests.md)｜基线 commit `e0badc7f`（2026-12-24 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/status/board-tests.md](../../docs/status/board-tests.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 已测试板卡
 
@@ -16,9 +16,9 @@ Armbian 测试数据中心里的每块板子都会跑一条自动化流水线—
 
 <!-- FLEET-START -->
 
-**84** 块板子——**68** 块通过，**16** 块失败。每块板子最近一次的测试；失败在前。
+**85** 块板子——**68** 块通过，**17** 块失败。每块板子最近一次的测试；失败在前。
 
-## ❌ 失败（16）
+## ❌ 失败（17）
 
 ### ❌ Banana Pi R4 01
 
@@ -59,6 +59,21 @@ xychart-beta
     y-axis "W" 0.5 --> 6.0
     line [3.7, 3.7, 5.2, 4.8, 4.5, 4.2, 4.5, 4.5, 4.4, 5.0, 4.6, 3.8, 4.3, 2.7, 1.3, 2.9, 3.6, 3.8, 4.1, 4.1, 4.2, 4.2, 4.2, 4.2, 4.3, 4.3, 4.3, 4.3, 4.3, 4.3, 4.4, 4.4, 4.4, 4.4, 4.4, 4.4, 4.4, 4.4, 4.5, 4.5]
 ```
+
+### ❌ DragonStation 01
+
+`radxa-dragonstation` · **inplace** · image `27.02.0-trunk` · 1 ✅ · 1 ❌ · 6 ⏭️
+
+| 模块 | 状态 | 时间 | 详情 |
+|:--|:--:|--:|:--|
+| upgrade | ✅ | 34 s | nightly · 27.02.0-trunk → 27.02.0-trunk |
+| reboot | ❌ | 201 s | warm |
+| kernel-switch | ⏭️ | — | skipped=board down after reboot/power-cycle |
+| reboot | ⏭️ | — | reboot |
+| hw-perf | ⏭️ | — | board down after reboot/power-cycle |
+| dvfs | ⏭️ | — | — |
+| net-iperf | ⏭️ | — | board down after reboot/power-cycle |
+| store-versions | ⏭️ | — | — |
 
 ### ❌ Edge2 01
 

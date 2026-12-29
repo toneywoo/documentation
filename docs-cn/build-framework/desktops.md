@@ -3,7 +3,7 @@ seo_title: "Armbian 桌面：armbian-config 开发者指南"
 description: "armbian-config 的 Armbian 桌面子模块参考：YAML 驱动的安装管线、分层的最小/中档/完整桌面、自动登录与软件包覆盖。"
 ---
 
-> 译自 [docs/build-framework/desktops.md](../../docs/build-framework/desktops.md)｜基线 commit `065b01c5`｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/build-framework/desktops.md](../../docs/build-framework/desktops.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 桌面
 
@@ -215,7 +215,7 @@ Ubuntu 的全部四个组件，所以 `bianbu.yaml` 在 `repo:` 层级设置
 `preferences` 很少需要——仅当供应商归档的优先级必须压过发行版时。每个
 列表条目变成一个小节（stanza），为两种形式之一。`origin` + `suite` 形式：
 
-```
+```text
 Package: *
 Pin: release o=<origin>, n=<suite>
 Pin-Priority: <priority>
@@ -223,7 +223,7 @@ Pin-Priority: <priority>
 
 或 `origin_host` 形式（按归档主机钉住，`bianbu.yaml` 即如此使用）：
 
-```
+```text
 Package: *
 Pin: origin <host>
 Pin-Priority: <priority>
@@ -1186,7 +1186,7 @@ Debian 和 Ubuntu 都发布 `gdm3` 软件包，但它们读不同的配置文件
 
 Ubuntu noble 自带的 `/etc/gdm3/custom.conf` 模板带有一条被注释的示例行：
 
-```
+```ini
 #  AutomaticLoginEnable = true
 ```
 
