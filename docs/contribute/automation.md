@@ -44,7 +44,7 @@ Recommended images on the download pages and in [Armbian imager](https://imager.
 
 Example:
 
-```
+```text
 bananapim7/archive/Armbian_[0-9].*Bananapim7_bookworm_vendor_[0-9]*.[0-9]*.[0-9]*_minimal.img.xz
 bananapim7/archive/Armbian_[0-9].*Bananapim7_noble_vendor_[0-9]*.[0-9]*.[0-9]*_gnome-kisak_desktop.img.xz
 ```
@@ -69,7 +69,7 @@ Boards are classified by architecture and GPU capability to pick a desktop envir
 |:--|:--|:--|
 | **Fast HDMI** | ARM64/x86 with video, not in the slow list | GNOME |
 | **Slow HDMI** | 32-bit ARM, or a SoC in the slow list | XFCE |
-| **Headless** | `BOARD_HAS_VIDEO` is false | CLI only |
+| **Headless** | Board sets `DESKTOP_SUPPORT="no"` (inventory: `BOARD_HAS_VIDEO` is false) | CLI only |
 | **RISC-V** | `ARCH = riscv64` | XFCE |
 | **LoongArch** | `ARCH = loongarch64` | CLI only |
 
@@ -118,13 +118,13 @@ Three further files tune the generator:
 
 Extension map format — note the **double colon** before `ENABLE_EXTENSIONS`, which is what the parser matches on:
 
-```
+```text
 BOARD[:branch[:branch...]]::ENABLE_EXTENSIONS="ext1,ext2"
 ```
 
 One branch, several branches, and all branches:
 
-```
+```text
 recomputer-rk3576-devkit:vendor::ENABLE_EXTENSIONS="seeed-extension"
 khadas-vim1s:legacy:current:edge::ENABLE_EXTENSIONS="image-output-oowow"
 khadas-edge2:::ENABLE_EXTENSIONS="image-output-oowow"
