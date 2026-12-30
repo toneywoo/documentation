@@ -7,7 +7,7 @@ category: "Management"
 comments: true
 ---
 
-> 译自 [docs/software/proxmox-ve.md](../../docs/software/proxmox-ve.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/software/proxmox-ve.md](../../docs/software/proxmox-ve.md)｜基线 commit `54317b21`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # Proxmox VE
 
@@ -75,7 +75,7 @@ armbian-config --cmd PVE001
     - **建议：**主机名应在 `/etc/hosts` 中解析到一个
       非回环 IP，例如：
 
-        ```text
+        ```
         192.168.1.50   pve.local pve
         ```
 

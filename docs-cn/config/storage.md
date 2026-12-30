@@ -4,7 +4,7 @@ description: "用 armbian-config 在单板计算机上把 Armbian 安装到 eMMC
 comments: true
 ---
 
-> 译自 [docs/config/storage.md](../../docs/config/storage.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/config/storage.md](../../docs/config/storage.md)｜基线 commit `54317b21`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 存储
 
@@ -639,7 +639,7 @@ armbian-config --cmd TUNE01
       `vm.swappiness`。排序更晚的文件仍然能赢过它，所以 `apply` 会检查
       结果并点名获胜的文件：
 
-      ```text
+      ```
       WARNING: vm.swappiness is 100, profile asked for 1
                overridden by /etc/sysctl.d/99-sysctl.conf
                (which is a link to /etc/sysctl.conf)
