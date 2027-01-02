@@ -4,7 +4,7 @@ seo_title: "Armbian 下载镜像：覆盖范围与异常"
 description: "dl.armbian.com 上为每块板子发布的 Armbian 镜像，以及异常：过时的板子、下载源上的非标准板子、缺少镜像的受支持板子。"
 ---
 
-> 译自 [docs/status/download-images.md](../../docs/status/download-images.md)｜基线 commit `b37ba3dd`（2026-12-30 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
+> 译自 [docs/status/download-images.md](../../docs/status/download-images.md)｜基线 commit `f9784730`（2027-01-02 随上游 main 重译）｜2026-12-13 译｜[索引与约定](../INDEX.md)
 
 # 下载镜像
 
@@ -15,34 +15,41 @@ description: "dl.armbian.com 上为每块板子发布的 Armbian 镜像，以及
 
 ## 下载镜像报告
 
-_来源：`https://github.armbian.com/armbian-images.json`——452 块板子共 2495 个镜像资产，生成于 2026-12-28 17:49 UTC。_
+_来源：`https://github.armbian.com/armbian-images.json`——453 块板子共 2385 个镜像资产，生成于 2026-12-31 18:50 UTC。_
 
 ## 概览
 
 | channel | 镜像数 | 板子数 | 版本 |
 | --- | --- | --- | --- |
-| Download（dl.armbian.com，按板子发布） | 981 | 184 | 5 个版本（…26.11.10） |
 | Community nightly | 965 | 267 | 26.11.0-trunk.181 |
-| CI nightly | 407 | 182 | 27.2.0-trunk.2 |
+| Download（dl.armbian.com，按板子发布） | 847 | 199 | 26.11.3, 26.11.11, 26.11.12 |
+| CI nightly | 431 | 194 | 27.2.0-trunk.6 |
 | Appliance 镜像（kali/omv/homeassistant） | 141 | 116 | 26.11.10 |
-| （孤儿——无仓库） | 1 | 1 | 26.11.11 |
+| （孤儿——无仓库） | 1 | 1 | 26.11.13 |
 
-当前下载发布线：**26.11.10/26.11.7/26.11.3**。
+当前下载发布线：**26.11.12/26.11.11/26.11.3**。
 
 ## 非标准板子
 
-_`dl.armbian.com`（主要的按板子下载源）上有镜像的 `csc`/`wip`/`tvb` 板子共 **1** 块。_
+_`dl.armbian.com`（主要的按板子下载源）上有镜像的 `csc`/`wip`/`tvb` 板子共 **2** 块。_
 
 | 板子 | 支持状态 | 最新版本 | 名称 |
 | --- | --- | --- | --- |
+| radxa-dragonstation | `wip` | 26.11.11 | DragonStation |
 | ztl-a568 | `csc` | 26.11.3 | A568 |
 
-## 缺少下载镜像的板子
+## 没有视频输出的板子的桌面镜像
 
-_`dl.armbian.com` 上缺席的 `conf`（标准支持）板子共 **1** 块——只有 nightly/appliance，或者哪里都没有。_
+_清单报告没有视频输出、却已有桌面变体镜像的板子共 **7** 块。_
 
-| 板子 | 名称 | 存在于 |
+| 板子 | 名称 | 桌面镜像（变体·分支·渠道） |
 | --- | --- | --- |
-| bananapim1plus | Banana Pi M1+ | CI |
+| easepi-r1 | EasePi-R1 | gnome·current·community, kde-plasma·current·community |
+| hinlink-h68k | H68K | gnome·current·community, kde-plasma·current·community |
+| hinlink-hnas | HNAS | gnome·current·community, kde-plasma·current·community |
+| nanopi-r5c | NanoPi R5C | gnome·current·community, kde-plasma·current·community |
+| nanopi-r5s | NanoPi R5S | gnome·current·community, kde-plasma·current·community |
+| photonicat2 | Photonicat2 | gnome·current·community, kde-plasma·current·community |
+| xiaobao-nas | xiaobao-nas | xfce·current·community |
 
 <!-- download-images:end -->
